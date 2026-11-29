@@ -291,6 +291,55 @@ body{{background:#0C0B12;overflow:hidden}}
 <div class="tip"><small>LURE TEAM TIP</small>{esc(s.get('tip'))}</div></body></html>"""
 
 
+def homesafe_html(s):
+    """Rebuild of the real Lure 'Get home safe' screen (src/app/home-safe.tsx, exact texts + dark palette), in a phone.
+    No App Store screenshot of this screen exists. s: {"state": "start"|"onway"|"home", "title": "...", "sub": "...", "mins": 12}"""
+    st = s.get("state", "start")
+    shield = '<svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="#3DD6C4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>'
+    house = lambda c, z: f'<svg width="{z}" height="{z}" viewBox="0 0 24 24" fill="none" stroke="{c}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg>'
+    head = f'<div class="hd"><div class="ic">{shield}</div><div class="x">&#10005;</div></div>'
+    if st == "home":
+        body = f'<div class="done"><div class="hc">{house("#08221F", 84)}</div><div class="h">Home safe. Sleep well.</div><div class="btn light">Close</div></div>'
+    elif st == "onway":
+        body = (head + '<div class="h">On your way home</div>'
+                f'<div class="mu">You told a friend {s.get("mins", 12)} min ago. Let them know when you’re in.</div><div class="fl"></div>'
+                f'<div class="btn pulse">{house("#1A0B05", 38)}I’m home</div><div class="btn ghost">Cancel</div>')
+    else:
+        steps = ['Pick a friend you trust in the next screen', 'They get your location as a map link', 'Tap “I’m home” when you’re in']
+        rows = ''.join(f'<div class="st"><b>{i+1}</b><span>{esc(t)}</span></div>' for i, t in enumerate(steps))
+        body = (head + '<div class="h">Get home safe</div>'
+                '<div class="mu">Send one friend where you are right now, through WhatsApp or iMessage. When you’re in, one tap tells them you made it.</div>'
+                f'<div class="sts">{rows}</div><div class="fl"></div>'
+                '<div class="fa">Lure doesn’t store or track your walk. The message goes straight from your phone to your friend. In an emergency, call 112.</div>'
+                '<div class="btn">Send my location</div>')
+    return f"""<html><head><style>{BASE}
+body{{background:#0C0B12}}
+.top{{position:absolute;top:110px;left:50px;right:50px;text-align:center}}
+.top h1{{font-size:{s.get('size', 88)}px}} .top h1 em{{font-style:normal;color:#FF6A3D}}
+.top .sub{{margin-top:18px;font-size:42px;font-weight:600;color:#3DD6C4}}
+.ph{{position:absolute;left:50%;top:{s.get('phone_top', 520)}px;width:860px;height:1500px;margin-left:-430px;background:#0C0B12;border:14px solid #2A2733;border-bottom:0;border-radius:120px 120px 0 0;overflow:hidden;box-shadow:0 0 0 4px #000,0 40px 120px rgba(255,106,61,.25);animation:zoom {s['dur']}s linear both;transform-origin:50% 20%}}
+@keyframes zoom{{from{{transform:scale(1)}}to{{transform:scale(1.04)}}}}
+.scr{{position:absolute;inset:70px 42px 0 42px;display:flex;flex-direction:column;gap:38px}}
+.hd{{display:flex;justify-content:space-between;align-items:center}}
+.ic{{width:110px;height:110px;border-radius:55px;background:rgba(61,214,196,.13);display:flex;align-items:center;justify-content:center}}
+.x{{width:80px;height:80px;border-radius:40px;background:#1F1C29;display:flex;align-items:center;justify-content:center;font-size:34px;color:#fff}}
+.h{{font-size:66px;font-weight:700;letter-spacing:-1.5px;line-height:1.05}}
+.mu{{font-size:33px;color:#A39DB0;line-height:1.4;font-weight:500}}
+.sts{{display:flex;flex-direction:column;gap:22px}}
+.st{{display:flex;gap:26px;align-items:center;font-size:31px;font-weight:500}}
+.st b{{width:60px;height:60px;border-radius:30px;background:#1F1C29;display:flex;align-items:center;justify-content:center;font-size:28px;flex:none}}
+.fl{{flex:1;max-height:90px}}
+.fa{{font-size:26px;color:#6E687A;line-height:1.4}}
+.btn{{height:114px;border-radius:57px;background:#FF6A3D;color:#1A0B05;font-weight:700;font-size:34px;display:flex;align-items:center;justify-content:center;gap:20px}}
+.btn.ghost{{background:transparent;color:#fff;border:2px solid #2A2733}} .btn.light{{background:#fff;color:#0C0B12;margin-top:40px}}
+.pulse{{animation:pl .8s infinite}} @keyframes pl{{0%{{box-shadow:0 0 0 0 rgba(255,106,61,.7)}}100%{{box-shadow:0 0 0 40px rgba(255,106,61,0)}}}}
+.done{{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:34px;height:900px;text-align:center}}
+.hc{{width:180px;height:180px;border-radius:90px;background:#3DD6C4;display:flex;align-items:center;justify-content:center}}
+.done .btn{{width:100%}}
+</style></head><body><div class="top"><h1>{esc(s.get('title')).replace('[', '<em>').replace(']', '</em>')}</h1>{f'<div class="sub">{esc(s["sub"])}</div>' if s.get('sub') else ''}</div>
+<div class="ph"><div class="scr">{body}</div></div></body></html>"""
+
+
 def main(path):
     spec = json.load(open(path))
     outdir = os.path.join(ROOT, spec["dir"])
@@ -307,7 +356,7 @@ def main(path):
                 pg.screenshot(path=os.path.join(outdir, s["id"] + ".png"), omit_background=True)
                 pg.close()
                 continue
-            open(page_file, "w").write({"phone": phone_html, "end": end_html, "mapzoom": mapzoom_html, "ab": ab_html, "chat": chat_html, "card": card_html, "phonestill": phonestill_html, "quest": quest_html}[s["type"]](s))
+            open(page_file, "w").write({"phone": phone_html, "end": end_html, "mapzoom": mapzoom_html, "ab": ab_html, "chat": chat_html, "card": card_html, "phonestill": phonestill_html, "quest": quest_html, "homesafe": homesafe_html}[s["type"]](s))
             ctx = b.new_context(viewport={"width": W, "height": H}, record_video_dir=tmp, record_video_size={"width": W, "height": H})
             pg = ctx.new_page()
             pg.goto("file://" + page_file)

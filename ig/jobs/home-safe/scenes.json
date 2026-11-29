@@ -1,0 +1,14 @@
+{"dir": "ig/jobs/home-safe", "scenes": [
+ {"id": "hook", "type": "homesafe", "state": "start", "dur": 2.0, "title": "“Text me when\nyou’re [home].”", "sub": "Nobody ever does.", "size": 96, "phone_top": 560},
+ {"id": "chat", "type": "chat", "dur": 2.4, "top": "3 AM.\nStill [no text].", "group": "Noor",
+  "msgs": [{"from": "Noor", "text": "text me when you're home!!", "at": 0.05},
+           {"from": "Noor", "text": "??", "at": 0.9},
+           {"from": "Noor", "text": "helloooo", "at": 1.6}]},
+ {"id": "sent", "type": "chat", "dur": 2.3, "top": "Before you walk home,\n[Lure] writes this:", "group": "Noor",
+  "msgs": [{"me": true, "text": "Heading home now. I’ll text you when I’m in.", "at": 0.05},
+           {"me": true, "text": "This is where I am now: 📍 map link", "at": 0.6}]},
+ {"id": "onway", "type": "homesafe", "state": "onway", "dur": 2.0, "title": "One tap when\nyou’re [in].", "size": 96, "mins": 23, "phone_top": 480},
+ {"id": "home", "type": "homesafe", "state": "home", "dur": 1.8, "title": "Lure doesn’t\n[track] your walk.", "size": 96, "phone_top": 480},
+ {"id": "ask", "type": "card", "dur": 2.6, "title": "What should Lure\nbuild [next]?", "sub": "One word 👇", "size": 108},
+ {"id": "end", "type": "end", "dur": 1.9, "title": "Plan. Post. Meet.", "sub": "Free on iPhone"}
+]}

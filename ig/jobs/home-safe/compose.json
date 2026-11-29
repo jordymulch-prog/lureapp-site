@@ -1,0 +1,6 @@
+{"out": "ig/home-safe",
+ "segments": [
+  {"src": "ig/jobs/home-safe/hook.mp4", "dur": 2.0}, {"src": "ig/jobs/home-safe/chat.mp4", "dur": 2.4}, {"src": "ig/jobs/home-safe/sent.mp4", "dur": 2.3},
+  {"src": "ig/jobs/home-safe/onway.mp4", "dur": 2.0}, {"src": "ig/jobs/home-safe/home.mp4", "dur": 1.8}, {"src": "ig/jobs/home-safe/ask.mp4", "dur": 2.6}, {"src": "ig/jobs/home-safe/end.mp4", "dur": 1.9}],
+ "music": "ig/jobs/home-safe/music.mp3", "music_vol": [[0, 0.85]],
+ "blip_at": [0.05, 2.0, 4.4, 6.7, 8.7, 10.5], "cover_at": 0.6}
