@@ -1,0 +1,9 @@
+{"dir": "ig/jobs/side-quests-2", "scenes": [
+ {"id": "hook", "type": "card", "dur": 2.0, "title": "GTA 6 map: huge.\n\n[Amsterdam] on\na Monday:", "size": 120},
+ {"id": "q1", "type": "quest", "dur": 1.8, "n": "1", "name": "Winkel 43", "cat": "Breakfast + cake", "tip": "Famous for its apple pie, right on the Noordermarkt.", "fx": 0.4, "fy": 0.35, "color": "#3DD6C4"},
+ {"id": "q2", "type": "quest", "dur": 1.8, "n": "2", "name": "Van Stapele", "cat": "Bakery", "tip": "Known for one famous chocolate cookie. Expect a queue.", "fx": 0.55, "fy": 0.55, "color": "#FFC23D"},
+ {"id": "q3", "type": "quest", "dur": 1.8, "n": "3", "name": "Boom Chicago", "cat": "Comedy", "tip": "English-language comedy shows.", "fx": 0.3, "fy": 0.5, "color": "#FF6A3D"},
+ {"id": "zoom", "type": "mapzoom", "dur": 2.2, "shot": "appstore/lure-appstore-1-map.png", "title": "All on the [Lure map].", "sub": "Plus which friends are out. Live."},
+ {"id": "ask", "type": "card", "dur": 2.6, "title": "1, 2 or 3?\nPick [one].", "sub": "Comment the number 👇", "size": 120},
+ {"id": "end", "type": "end", "dur": 1.9, "title": "Plan. Post. Meet.", "sub": "Free on iPhone"}
+]}

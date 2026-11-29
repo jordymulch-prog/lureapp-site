@@ -12,15 +12,13 @@
   "stats": {
    "reach": 17,
    "views": 21,
-   "skip_rate": 0.833,
-   "avg_watch_s": 4.49,
+   "skip": 0.833,
+   "avg_watch_s": 4.5,
    "comments": 0,
    "shares": 0,
-   "saves": 0,
-   "likes": 1,
-   "checked": "2026-11-28",
-   "age_h": 187,
-   "judged": true
+   "saved": 0,
+   "age_h": 210,
+   "checked": "2026-11-29"
   }
  },
  {
@@ -43,15 +41,13 @@
   "stats": {
    "reach": 81,
    "views": 98,
-   "skip_rate": 0.921,
-   "avg_watch_s": 1.93,
+   "skip": 0.921,
+   "avg_watch_s": 1.9,
    "comments": 0,
    "shares": 1,
-   "saves": 0,
-   "likes": 1,
-   "checked": "2026-11-28",
-   "age_h": 168,
-   "judged": true
+   "saved": 0,
+   "age_h": 192,
+   "checked": "2026-11-29"
   }
  },
  {
@@ -74,15 +70,13 @@
   "stats": {
    "reach": 14,
    "views": 16,
-   "skip_rate": 0.929,
-   "avg_watch_s": 1.78,
+   "skip": 0.929,
+   "avg_watch_s": 1.8,
    "comments": 0,
    "shares": 0,
-   "saves": 0,
-   "likes": 0,
-   "checked": "2026-11-28",
-   "age_h": 144,
-   "judged": true
+   "saved": 0,
+   "age_h": 168,
+   "checked": "2026-11-29"
   }
  },
  {
@@ -112,15 +106,13 @@
   "stats": {
    "reach": 1,
    "views": 1,
-   "skip_rate": null,
-   "avg_watch_s": null,
    "comments": 0,
    "shares": 0,
-   "saves": 0,
-   "likes": 0,
-   "checked": "2026-11-28",
-   "age_h": 114,
-   "judged": true
+   "saved": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "age_h": 138,
+   "checked": "2026-11-29"
   }
  },
  {
@@ -142,15 +134,14 @@
   "stats": {
    "reach": 7,
    "views": 9,
-   "skip_rate": 0.857,
-   "avg_watch_s": 2.18,
+   "skip": 0.857,
+   "avg_watch_s": 2.2,
    "comments": 0,
    "shares": 0,
-   "saves": 0,
-   "likes": 1,
-   "checked": "2026-11-28",
-   "age_h": 42,
-   "judged": false
+   "saved": 0,
+   "age_h": 66,
+   "judged": true,
+   "checked": "2026-11-29"
   }
  },
  {
@@ -226,7 +217,20 @@
   "note": "0-credit version of mila-maps per plan (no new Kling, no crew face: rule 8 no AI faces as hook). New scenes.py type 'quest' (real map background, badge, real spot + team tip). Hard cuts + blips, music re-used (own ElevenLabs track from gta-friends). No AI people -> no AI label needed.",
   "media_id": "17970664512199774",
   "posted_at": "2026-11-28 ~12:00 UTC",
-  "trial_b": "refused by Instagram (too few followers); ig/mila-maps-b.mp4 kept, unused"
+  "trial_b": "refused by Instagram (too few followers); ig/mila-maps-b.mp4 kept, unused",
+  "stats": {
+   "reach": 106,
+   "views": 119,
+   "skip": 0.673,
+   "avg_watch_s": 3.0,
+   "total_watch_s": 316.6,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "age_h": 24,
+   "early": true,
+   "checked": "2026-11-29"
+  }
  },
  {
   "date": "2026-11-29",
@@ -243,5 +247,21 @@
   "note": "0-credit version of yusuf-feature; Yusuf not shown (rule 8: no AI faces as hook). No App Store screenshot of Get home safe exists: new scenes.py type 'homesafe' rebuilds the screen with the exact texts and dark palette from jordymulch-prog/lure src/app/home-safe.tsx (start / on your way / home safe states). Message text in the chat scene is the exact prefilled share text. Chat with 'Noor' is a generic meme chat (character, not a user). No AI people -> no AI label needed. First publish attempt failed (container ERROR, file not yet on Pages); 2nd attempt OK.",
   "media_id": "18080307113438432",
   "posted_at": "2026-11-29 ~11:56 UTC"
+ },
+ {
+  "date": "2026-11-30",
+  "plan": "side-quests-2",
+  "pillar": "City spotlight + trend hook (GTA 6), no AI faces (series 'side quests', repeat of the 28 Nov winner)",
+  "format": "reel",
+  "title": "GTA 6 map: huge. Amsterdam on a Monday:",
+  "caption": "GTA 6 map: huge. Amsterdam on a Monday: 3 side quests from the Lure map.\n\n1. Winkel 43: famous for its apple pie, right on the Noordermarkt.\n2. Van Stapele Koekmakerij: known for one famous chocolate cookie. Expect a queue.\n3. Boom Chicago: English-language comedy shows.\n\nAll three are on the live Lure map, with a tip from our team, and you see which friends are out (the ones who share it).\n\n1, 2 or 3? Comment the number.\n\nFree on iPhone · link in bio\n\n#amsterdam #gta6 #studentlife #mondaymood #goingout #lureapp",
+  "file": "ig/side-quests-2.mp4",
+  "cover": "ig/side-quests-2.jpg",
+  "credits": 0,
+  "experiment": "E3: pick-one prompt ('1, 2 or 3? Comment the number.') vs mila-maps name-it prompt ('Which city next? Name it.'); everything else identical to mila-maps (text card first, same quest scenes, music, 14 s).",
+  "status": "ready",
+  "ready_for": "2026-11-30",
+  "spots": "Winkel 43, Van Stapele Koekmakerij, Boom Chicago (public.venues, Amsterdam, team tips verbatim; opening hours not in DB so no 'tonight/open now' claim)",
+  "note": "Replaces results-1: daans-pick was never posted, so there are no votes to report. Made 29 Nov (rule 6). No AI people -> no AI label."
  }
 ]
