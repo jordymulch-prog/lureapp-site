@@ -239,7 +239,9 @@
   "cover": "ig/home-safe.jpg",
   "credits": 0,
   "experiment": "E8 B: first frame = app screen (Get home safe) with the hook line on top, vs mila-maps (A) = text-only meme card first. Same look, hard cuts + blips, same music, 15 s, same 'name it' prompt type.",
-  "status": "made",
-  "note": "0-credit version of yusuf-feature; Yusuf not shown (rule 8: no AI faces as hook). No App Store screenshot of Get home safe exists: new scenes.py type 'homesafe' rebuilds the screen with the exact texts and dark palette from jordymulch-prog/lure src/app/home-safe.tsx (start / on your way / home safe states). Message text in the chat scene is the exact prefilled share text. Chat with 'Noor' is a generic meme chat (character, not a user). No AI people -> no AI label needed."
+  "status": "posted",
+  "note": "0-credit version of yusuf-feature; Yusuf not shown (rule 8: no AI faces as hook). No App Store screenshot of Get home safe exists: new scenes.py type 'homesafe' rebuilds the screen with the exact texts and dark palette from jordymulch-prog/lure src/app/home-safe.tsx (start / on your way / home safe states). Message text in the chat scene is the exact prefilled share text. Chat with 'Noor' is a generic meme chat (character, not a user). No AI people -> no AI label needed. First publish attempt failed (container ERROR, file not yet on Pages); 2nd attempt OK.",
+  "media_id": "18080307113438432",
+  "posted_at": "2026-11-29 ~11:56 UTC"
  }
 ]
