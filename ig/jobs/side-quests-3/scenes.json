@@ -1,0 +1,6 @@
+{"dir": "ig/jobs/side-quests-3", "scenes": [
+ {"id": "hook", "type": "card", "dur": 2.0, "title": "Exam season\nand a night out.\n\nThese can\n[coexist] btw.", "size": 112},
+ {"id": "q1", "type": "quest", "dur": 1.8, "n": "1", "name": "Holtkamp", "cat": "Bakery", "tip": "Classic bakery, famous for its croquettes.", "fx": 0.45, "fy": 0.4, "color": "#3DD6C4"},
+ {"id": "q2", "type": "quest", "dur": 1.8, "n": "2", "name": "Muziekgebouw", "cat": "Concert hall", "tip": "Concert hall on the IJ, with a view over the water.", "fx": 0.6, "fy": 0.3, "color": "#FFC23D"},
+ {"id": "q3", "type": "quest", "dur": 1.8, "n": "3", "name": "Paradiso", "cat": "Live music", "tip": "Iconic concert venue in a former church.", "fx": 0.35, "fy": 0.6, "color": "#FF6A3D"}
+]}

@@ -136,12 +136,13 @@
       "views": 9,
       "skip": 0.857,
       "avg_watch_s": 2.2,
+      "total_watch_s": 15.3,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "age_h": 66,
-      "judged": true,
-      "checked": "2026-11-29"
+      "age_h": 97,
+      "early": false,
+      "checked": "2026-11-30"
     }
   },
   {
@@ -227,9 +228,9 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "age_h": 24,
-      "early": true,
-      "checked": "2026-11-29"
+      "age_h": 55,
+      "early": false,
+      "checked": "2026-11-30"
     }
   },
   {
@@ -246,7 +247,21 @@
     "status": "posted",
     "note": "0-credit version of yusuf-feature; Yusuf not shown (rule 8: no AI faces as hook). No App Store screenshot of Get home safe exists: new scenes.py type 'homesafe' rebuilds the screen with the exact texts and dark palette from jordymulch-prog/lure src/app/home-safe.tsx (start / on your way / home safe states). Message text in the chat scene is the exact prefilled share text. Chat with 'Noor' is a generic meme chat (character, not a user). No AI people -> no AI label needed. First publish attempt failed (container ERROR, file not yet on Pages); 2nd attempt OK.",
     "media_id": "18080307113438432",
-    "posted_at": "2026-11-29 ~11:56 UTC"
+    "posted_at": "2026-11-29 ~11:56 UTC",
+    "stats": {
+      "reach": 3,
+      "views": 5,
+      "skip": 0.75,
+      "avg_watch_s": 6.4,
+      "total_watch_s": 25.5,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "age_h": 31,
+      "early": true,
+      "checked": "2026-11-30",
+      "note": "E8 B: reach collapsed to 3 (mila-maps 106 a day earlier, same time slot). Skip 75 % on only 5 views: too small to read."
+    }
   },
   {
     "date": "2026-11-30",
@@ -264,6 +279,35 @@
     "spots": "Winkel 43, Van Stapele Koekmakerij, Boom Chicago (public.venues, Amsterdam, team tips verbatim; opening hours not in DB so no 'tonight/open now' claim)",
     "note": "Replaces results-1: daans-pick was never posted, so there are no votes to report. Made 29 Nov (rule 6). No AI people -> no AI label.",
     "media_id": "17999593347108614",
-    "posted_at": "2026-11-30T17:52Z"
+    "posted_at": "2026-11-30T17:52Z",
+    "stats": {
+      "reach": 0,
+      "views": 0,
+      "skip": null,
+      "avg_watch_s": null,
+      "total_watch_s": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "age_h": 0,
+      "early": true,
+      "checked": "2026-11-30"
+    }
+  },
+  {
+    "date": "2026-12-01",
+    "plan": "side-quests-3",
+    "pillar": "City spotlight + fresh trend meme hook ('These can coexist btw', SocialBee 26 Nov), no AI faces (series 'side quests')",
+    "format": "reel",
+    "title": "Exam season and a night out. These can coexist btw.",
+    "caption": "Exam season and a night out. These can coexist btw. 3 side quests from the Lure map:\n\n1. Holtkamp: classic bakery, famous for its croquettes.\n2. Muziekgebouw: concert hall on the IJ, with a view over the water.\n3. Paradiso: iconic concert venue in a former church.\n\nAll three are on the live Lure map, with a tip from our team, and you see which friends are out (the ones who share it).\n\n1, 2 or 3? Comment the number.\n\nFree on iPhone · link in bio\n\n#amsterdam #examseason #studentlife #goingout #lureapp",
+    "file": "ig/side-quests-3.mp4",
+    "cover": "ig/side-quests-3.jpg",
+    "credits": 0,
+    "experiment": "E10: hook text = fresh trend meme ('These can coexist btw', 26 Nov) vs side-quests-2's aging GTA 6 hook (11 days). Everything else identical to side-quests-2 (text card first, quest scenes, map, same pick-one prompt, music, 14 s).",
+    "status": "ready",
+    "ready_for": "2026-12-01",
+    "spots": "Patisserie Holtkamp, Muziekgebouw, Paradiso (public.venues, Amsterdam, team tips verbatim; no opening hours claim)",
+    "note": "Made 30 Nov (rule 6). No AI people -> no AI label."
   }
 ]
