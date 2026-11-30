@@ -1,5 +1,12 @@
 # Lure: the marketing story (read before every post)
 
+## PEOPLE + VARIETY (Jordy, 30 Nov 2026, after side-quests-2: "Gare video, onze content moet beter"). Overrides everything below where it conflicts.
+1. **More people.** Jordy: "juist meer mensen" + "meer AI-video". Reels show young people (AI video) in recognisable going-out situations: friends on the street, in a bar, getting ready, walking home. **Different young people every time, not the fixed crew** (Jordy's choice 30 Nov). MORE LIFE round 2 point 2 ("no AI faces") is lifted for these people; they are still never presented as customers, reviewers or real users.
+2. **Something different every post.** Jordy: "niet de hele tijd dezelfde soort video's, je moet iedere keer wat anders". No two posts in a row with the same format, setting or hook type. Rotate: AI people video, AI photo-dump, chat/POV meme, A/B pick with real spots, side quests, feature POV, results. The learning loop compares formats against each other instead of repeating one winner.
+3. **Budget stays 200 credits/month (Jordy, 30 Nov).** Cheapest people shot: Seedance 2.0 Mini, 5 s, 720p, no audio = 5 credits (Hailuo 2.3 fast 6 s = 4, Kling 3.0 6 s = 12). Balance 30 Nov after no-plan: ~21 credits until 20 Dec = about 4 more people shots. Spread them; other days use 0-credit formats (and still never the same as the day before). Check balance and estimate every time.
+4. **AI label:** every post with AI people needs Instagram's AI label; remind Jordy in the report.
+5. App facts used in people videos (checked in `src/app/tonight.tsx`, 30 Nov): the vote "Where are we going tonight?" is for everyone in the city; at 21:00 one spot wins and becomes tonight's Lure spot, where check-ins count double. It is NOT a vote inside your own friend group.
+
 ## MORE LIFE, round 2 (Jordy, 27 Nov 2026, after seeing daans-pick-2). Overrides the round-1 points below where they conflict.
 Jordy: daans-pick-2 (multi-shot Kling, HUD, whooshes) was *still too boring, looks too AI, the transitions are ugly*; "it has to be more extreme", ride what is popular right now (GTA 6) and what people like to copy.
 1. **Meme-native beats cinematic.** Build on a format that is going viral this week (copy the structure and the joke, never the assets): before/after slides, group-chat screenshots, POV text, "us now vs us on <date>". Make the joke about friends and going out, so Lure is the honest punchline.

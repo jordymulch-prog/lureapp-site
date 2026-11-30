@@ -60,24 +60,25 @@ Budget on 24 Nov: 73 credits until 20 Dec. One 6 s Kling 3.0 shot = 12 credits, 
 - Tue 1-Thu 3 Dec: new list (posts 11+), lively 0-5 credit versions, December hooks (exam week, Sinterklaas 5 Dec, Christmas markets). Candidate (27 Nov research): **"Lure night calendar"**, 1-24 Dec, every day one door opens on a REAL spot from the Lure map (database + team tip), hard cuts, one-word question ("Been here? Yes/no"). 0 credits. Decide in the 30 Nov run (weekly review). 29 Nov learning: the side-quests format (meme hook card + real spots) is the leader, so the calendar idea fits it (one real spot per door); GTA 6 hooks only until ~3 Dec.
 - Mon 30: DONE (posted 30 Nov 18:49, media 17999593347108614, E3).
 
-## Posts 11-20 (written 30 Nov, weekly review). Base: the side-quests format (mila-maps: reach 106, skip 67 %, best by far) + rule 11 (change ONE thing vs the winner). 0 credits unless noted.
-Facts checked 30 Nov in the database: Amsterdam has 50 spots, only **12 with a team tip**; used: Foodhallen, Brouwerij 't IJ, Melkweg, Winkel 43, Van Stapele, Boom Chicago (+ Holtkamp, Muziekgebouw, Paradiso in side-quests-3). Left: Rijks, Blauwe Theehuis, 't Mandje. Never write a "team tip" ourselves: tips come from `public.venues.tip` only. The whole map has 7,350 spots in 458 cities (`public.venues`, not hidden): check which countries before using that number in a post.
+## Posts 11-20 (rewritten 30 Nov evening after Jordy: more AI people, varying young people, something different every post, budget stays 200)
+Read `lure-marketing.md` "PEOPLE + VARIETY" first. Never two posts in a row of the same kind. Credits: ~21 left after no-plan until 20 Dec (check balance first; cheapest people shot = Seedance 2.0 Mini 5 s 720p no audio, 5 cr; Hailuo 2.3 fast 6 s, 4 cr; a nano_banana still ~1 cr). If a planned people post doesn't fit the budget, swap it with a 0-credit kind that differs from yesterday's.
+Spot facts (DB, 30 Nov): Amsterdam 50 spots, 12 with a team tip; unused tipped: Holtkamp, Muziekgebouw, Paradiso (all in on-hold side-quests-3), Rijks, Blauwe Theehuis, 't Mandje. Never write a "team tip" ourselves.
 
-| # | date | plan id | Idea (one change vs the winner) | Prompt |
-|---|---|---|---|---|
-| 11 | Tue 1 Dec | side-quests-3 | READY in the log. E10: fresh trend hook card "Exam season and a night out. These can coexist btw." + Holtkamp, Muziekgebouw, Paradiso | "1, 2 or 3? Comment the number." |
-| 12 | Wed 2 Dec | side-quests-4 | Last 3 tipped spots (Rijks, Blauwe Theehuis, 't Mandje). Judge E3 first (side-quests-2 at 48 h): ≥1 comment → keep pick-one and use the better hook type (E10); 0 comments → E9: the prompt is the only change ("Our pick: <one of the 3>. Yours? 1, 2 or 3?"; the pick must be honest, from the team tips) | per E3 |
-| 13 | Thu 3 Dec | your-city-1 | Side quests in another big student city (Utrecht / Groningen / Rotterdam, whichever has the most spots in the DB): 3 real spots, name + category only (no tip card text unless the DB has one). Hook card "Not in Amsterdam? <City> is on the Lure map too:" | "Been to any? Yes or no." |
-| 14 | Fri 4 Dec | lotte-friday-1 | The one crew Reel left (~15 cr of 26). Rule 8: the crew shot is never frame 1; open on a meme text card ("Friday 20:00. Group chat: 47 messages, 0 plans.") → Lotte 6 s → real Drop vote screen → bar. E4 send-to-a-friend line. AI label needed | "Bar or club?" |
-| 15 | Sat 5 Dec | pakjesavond | Sinterklaas: hook card "Pakjesavond: done. Now what?" → 3 real Amsterdam spots (reuse best-performing tipped spots, say 'again' nowhere) | "1, 2 or 3?" |
-| 16 | Sun 6 Dec | your-city-2 | Same as #13, second city | "Been to any? Yes or no." |
-| 17 | Mon 7 Dec | vote-feature | Text card first (kept from the winner), topic = the Drop vote ("Where are we going tonight? Vote, the winner is picked at 21:00": check exact texts in the app code) | "Are you the one who never decides? Yes or no." |
-| 18 | Tue 8 Dec | side-quests-5 | Only if Jordy added new team tips; else your-city-3 | "1, 2 or 3?" |
-| 19 | Wed 9 Dec | study-or-night | Exam week: 2 real spots (a coffee spot vs a bar from the DB), hook from the E10 winner | "Study spot or night spot? A or B." |
-| 20 | Thu 10 Dec | results-2 | Real comment counts of posts 11-19 (numbers only, no usernames); if none, say so honestly and ask again | next pick-one |
-The "Lure night calendar" (24 doors) is DROPPED for now: it needs 24 tipped spots and we have 3 left. Back on if Jordy adds tips.
+| # | date | plan id | kind | Idea | Prompt (one-word answer) | cr |
+|---|---|---|---|---|---|---|
+| 11 | Tue 1 Dec | no-plan | AI people video | READY. 4 friends on an Amsterdam street at night, staring at phones: "Group chat: 99+ messages. Plan: none." → "21:00. Still on the street." → real map: "Can't decide? Amsterdam votes. At 21:00 one spot wins" → question | "Minutes, hours or never?" | 5 |
+| 12 | Wed 2 Dec | chat-meme | chat/POV meme, 0 cr | Illustrative group-chat screen (scenes.py `chat`): everyone says "idk, you pick" → punchline card → real Lure map/vote | "Who always says 'idk'? You or not you?" | 0 |
+| 13 | Thu 3 Dec | photo-dump | AI photo-dump | 4-5 AI phone photos of one night out (pre-drinks, street, bar, late snack), hard cuts on the beat, caption-style text; app moment = map with friends out | "Pre-drinks or straight out?" | 4-5 |
+| 14 | Fri 4 Dec | friday-people | AI people video | Friday 20:00: friends getting ready / on a tram, one opens Lure and sees which friends are out on the map → they go | "Bar or club?" | 5 |
+| 15 | Sat 5 Dec | pakjesavond | meme card + real spots, 0 cr | Sinterklaas: "Pakjesavond: done. Now what?" → 3 real spots (side-quests-3 spots, tips verbatim) | "1, 2 or 3?" | 0 |
+| 16 | Sun 6 Dec | this-or-that | A/B pick, 0 cr | Two real spots split-screen, big A / B, fast | "A or B?" | 0 |
+| 17 | Mon 7 Dec | exam-people | AI people video | Exam week: student in a library at 22:00 shuts the laptop, friends outside the window wave → map. Hook: "Exam season and one night out. These can coexist btw." | "Library or bar tonight?" | 4-5 |
+| 18 | Tue 8 Dec | home-safe-pov | feature POV, 0 cr | POV text: "3 AM. 'Text me when you're home.'" → real Get home safe facts (one friend gets a map link via WhatsApp/iMessage, one tap 'I'm home'; nothing stored) | "Do you text when you're home? Yes or no." | 0 |
+| 19 | Wed 9 Dec | photo-dump-2 | AI photo-dump | Christmas-market night with friends (only real spots if a market is in the DB, otherwise no place names) | "Glühwein or beer?" | 3-4 |
+| 20 | Thu 10 Dec | results-2 | results, 0 cr | Real comment counts of posts 11-19 (numbers only, no usernames); none = say so honestly | next one-word question | 0 |
+The "Lure night calendar" and lotte-friday-1 (crew) are DROPPED (Jordy 30 Nov: varying young people, not the crew; and only 6 tipped spots left).
 
-- Fri 4 Dec: **lotte-friday-1** = the one full crew Reel left (~15 cr, multi-shot: sofa → vote on Lure → bar), with E4.
+- (DROPPED 30 Nov, see posts 11-20) Fri 4 Dec: **lotte-friday-1** = the one full crew Reel left (~15 cr, multi-shot: sofa → vote on Lure → bar), with E4.
 Old order notes below stay for reference.
 
 **Order update (26 Nov):** the 25 Nov run was missed, so ask-hq-2 went out on Thu 26 Nov. Fri 27 Nov: daans-pick (ready, Friday "tonight" fits). Then Sat 28 mila-maps, Sun 29 yusuf-feature, Mon 30 results-1 (real comments of daans-pick only, and say so honestly; lotte-friday-1 is not out yet), Fri 4 Dec lotte-friday-1 (with E4). Tue 1-Thu 3 Dec need posts 11+: write the new list of 10 by the 30 Nov run (December ideas in `ig/learnings.md` research log). Budget 26 Nov: Higgsfield balance 41 credits; lotte-friday-1 + mila-maps + yusuf-feature need ~37, so the new list starts with 0-credit versions until 20 Dec.

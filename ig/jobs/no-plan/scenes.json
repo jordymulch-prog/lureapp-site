@@ -1,0 +1,6 @@
+{"dir": "ig/jobs/no-plan", "scenes": [
+ {"id": "o1", "type": "overlay", "pos": "top", "title": "Group chat:\n[99+] messages.\nPlan: none.", "size": 104},
+ {"id": "o2", "type": "overlay", "pos": "top", "title": "21:00.\nStill on\nthe street.", "size": 104},
+ {"id": "zoom", "type": "mapzoom", "dur": 2.6, "shot": "appstore/lure-appstore-1-map.png", "title": "Can't decide?\nAmsterdam [votes].", "sub": "At 21:00 one spot wins: tonight's Lure spot."},
+ {"id": "ask", "type": "card", "dur": 2.6, "title": "Minutes, hours\nor [never]?", "sub": "How long does your group take? Comment 👇", "size": 112}
+]}
