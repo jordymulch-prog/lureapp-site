@@ -1,0 +1,7 @@
+{"out": "ig/no-plan",
+ "segments": [
+  {"src": "ig/jobs/no-plan/people.mp4", "start": 0.0, "dur": 4.0, "audio": false, "punch": 1.06,
+   "overlays": [{"png": "ig/jobs/no-plan/o1.png", "from": 0.0, "to": 2.0}, {"png": "ig/jobs/no-plan/o2.png", "from": 2.0, "to": 4.0}]},
+  {"src": "ig/jobs/no-plan/zoom.mp4", "dur": 2.8}, {"src": "ig/jobs/no-plan/ask.mp4", "dur": 3.0}, {"src": "ig/jobs/no-plan/end.mp4", "dur": 1.9}],
+ "music": "ig/jobs/no-plan/music.mp3", "music_vol": [[0, 0.85]],
+ "blip_at": [0.05, 2.0, 4.0, 6.8, 9.8], "cover_at": 0.6}

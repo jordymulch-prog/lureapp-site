@@ -309,5 +309,27 @@
     "ready_for": "2026-12-01",
     "spots": "Patisserie Holtkamp, Muziekgebouw, Paradiso (public.venues, Amsterdam, team tips verbatim; no opening hours claim)",
     "note": "Made 30 Nov (rule 6). No AI people -> no AI label. 30 Nov: ON HOLD. Jordy on side-quests-2: 'Gare video, onze content moet beter.' Same format, so not posted until he approves a new direction."
+  },
+  {
+    "date": "2026-12-01",
+    "plan": "no-plan",
+    "pillar": "AI people video (varying young people, Jordy 30 Nov) + real city vote",
+    "format": "reel",
+    "title": "Group chat: 99+ messages. Plan: none.",
+    "caption": "Group chat: 99+ messages. Plan: none. Then it's 21:00 and you're still on the street.\n\nLure has a vote for exactly this: “Where are we going tonight?” Everyone in Amsterdam votes for a spot, and at 21:00 one spot wins and becomes tonight's Lure spot.\n\nMinutes, hours or never? How long does your group take to pick a spot?\n\nFree on iPhone · link in bio\n\n#amsterdam #goingout #groupchat #studentlife #nightout #lureapp",
+    "file": "ig/no-plan.mp4",
+    "cover": "ig/no-plan.jpg",
+    "credits": 5,
+    "higgsfield": {
+      "model": "seedance_2_0_mini",
+      "job_id": "8717a540-6b91-489d-920d-19944102585c",
+      "used_s": "0-4.0 (artifact after 4.3 s: a girl holds two phones)"
+    },
+    "experiment": "E11: format = AI people video as frame 1 (Jordy 30 Nov: more people, something different every post) vs side-quests text card (mila-maps 67 % skip, side-quests-2). Metrics: skip, reach, comments.",
+    "status": "ready",
+    "ready_for": "2026-12-01",
+    "ai_label": true,
+    "facts": "Vote texts from src/app/tonight.tsx: city-wide vote, 21:00 winner = tonight's Lure spot.",
+    "note": "Made 30 Nov evening after Jordy's feedback. Needs Instagram AI label (Jordy)."
   }
 ]
