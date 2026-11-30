@@ -71,7 +71,7 @@ Facts checked 30 Nov in the database: Amsterdam has 50 spots, only **12 with a t
 | 14 | Fri 4 Dec | lotte-friday-1 | The one crew Reel left (~15 cr of 26). Rule 8: the crew shot is never frame 1; open on a meme text card ("Friday 20:00. Group chat: 47 messages, 0 plans.") → Lotte 6 s → real Drop vote screen → bar. E4 send-to-a-friend line. AI label needed | "Bar or club?" |
 | 15 | Sat 5 Dec | pakjesavond | Sinterklaas: hook card "Pakjesavond: done. Now what?" → 3 real Amsterdam spots (reuse best-performing tipped spots, say 'again' nowhere) | "1, 2 or 3?" |
 | 16 | Sun 6 Dec | your-city-2 | Same as #13, second city | "Been to any? Yes or no." |
-| 17 | Mon 7 Dec | vote-feature | Text card first (kept from the winner), topic = the Drop vote ("Where are we going tonight? Vote, the winner is picked at 21:00": check exact texts in the app code) | "Who in your group never decides? One name... no: one word: 'me' or 'not me'" → final wording by the run, one word |
+| 17 | Mon 7 Dec | vote-feature | Text card first (kept from the winner), topic = the Drop vote ("Where are we going tonight? Vote, the winner is picked at 21:00": check exact texts in the app code) | "Are you the one who never decides? Yes or no." |
 | 18 | Tue 8 Dec | side-quests-5 | Only if Jordy added new team tips; else your-city-3 | "1, 2 or 3?" |
 | 19 | Wed 9 Dec | study-or-night | Exam week: 2 real spots (a coffee spot vs a bar from the DB), hook from the E10 winner | "Study spot or night spot? A or B." |
 | 20 | Thu 10 Dec | results-2 | Real comment counts of posts 11-19 (numbers only, no usernames); if none, say so honestly and ask again | next pick-one |
