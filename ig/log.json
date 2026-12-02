@@ -343,8 +343,9 @@
   "file": "ig/chat-meme.mp4",
   "cover": "ig/chat-meme.jpg",
   "credits": 0,
-  "status": "posting",
+  "status": "posted",
   "experiment": "E12: format = chat/POV meme (graphics only: illustrative group chat as frame 1 with hook text, punch card, real map, yes/no self-identification prompt) vs E11 no-plan (AI people video as frame 1). 0 credits, no AI people. Metrics: skip, reach, shares, comments.",
-  "media_id": null
+  "media_id": "18112322957353946",
+  "posted_at": "2026-12-02T17:54Z"
  }
 ]
