@@ -1,0 +1,9 @@
+{"out": "ig/chat-meme",
+ "segments": [
+  {"src": "ig/jobs/chat-meme/chat.mp4", "dur": 3.6},
+  {"src": "ig/jobs/chat-meme/punch.mp4", "dur": 1.7},
+  {"src": "ig/jobs/chat-meme/app.mp4", "dur": 2.8},
+  {"src": "ig/jobs/chat-meme/ask.mp4", "dur": 2.6},
+  {"src": "ig/jobs/chat-meme/end.mp4", "dur": 1.9}],
+ "music": "ig/jobs/chat-meme/music.mp3", "music_vol": [[0, 0.85]],
+ "blip_at": [0.05, 0.6, 1.1, 1.6, 2.3, 3.6, 5.3, 8.1, 10.7], "cover_at": 0.8}

@@ -1,0 +1,13 @@
+{"dir": "ig/jobs/chat-meme", "scenes": [
+ {"id": "chat", "type": "chat", "dur": 3.6, "top": "every group chat\nat [8 PM]:", "group": "going out tonight",
+  "msgs": [{"from": "Noor", "text": "so where are we going?", "at": 0.05},
+           {"from": "Sam", "text": "idk, you pick", "at": 0.6},
+           {"from": "Jules", "text": "idk 🤷", "at": 1.1},
+           {"from": "Tim", "text": "whatever you guys want", "at": 1.6},
+           {"me": true, "text": "ok but WHERE", "at": 2.3}],
+  "seen": "Seen by 6", "seen_at": 2.9},
+ {"id": "punch", "type": "card", "dur": 1.7, "title": "2 hours later:\nstill [idk].", "size": 120},
+ {"id": "app", "type": "mapzoom", "dur": 2.8, "shot": "appstore/lure-appstore-1-map.png", "title": "Skip the [idk].", "sub": "See where your friends already are."},
+ {"id": "ask", "type": "card", "dur": 2.6, "title": "Be honest:\nare you the\n[idk] friend?", "sub": "Yes or no 👇", "size": 112},
+ {"id": "end", "type": "end", "dur": 1.9, "title": "Plan. Post. Meet.", "sub": "Free on iPhone"}
+]}
