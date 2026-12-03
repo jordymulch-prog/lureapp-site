@@ -10,8 +10,8 @@
   "note": "Week 1 launch brand Reel, approved by Jordy. 4 Kling 3.0 shots + real app + ElevenLabs music.",
   "plan": "launch-reel",
   "stats": {
-   "checked": "2026-12-02",
-   "age_h": 288,
+   "checked": "2026-12-03",
+   "age_h": 312,
    "reach": 17,
    "views": 21,
    "skip_rate": 0.833,
@@ -19,6 +19,7 @@
    "comments": 0,
    "shares": 0,
    "saves": 0,
+   "likes": 1,
    "judged": true
   }
  },
@@ -40,8 +41,8 @@
    "higgsfield_balance": 90.04
   },
   "stats": {
-   "checked": "2026-12-02",
-   "age_h": 270,
+   "checked": "2026-12-03",
+   "age_h": 294,
    "reach": 81,
    "views": 98,
    "skip_rate": 0.921,
@@ -49,6 +50,7 @@
    "comments": 0,
    "shares": 1,
    "saves": 0,
+   "likes": 1,
    "judged": true
   }
  },
@@ -70,8 +72,8 @@
   },
   "media_id": "18349294801253799",
   "stats": {
-   "checked": "2026-12-02",
-   "age_h": 246,
+   "checked": "2026-12-03",
+   "age_h": 270,
    "reach": 14,
    "views": 16,
    "skip_rate": 0.929,
@@ -79,6 +81,7 @@
    "comments": 0,
    "shares": 0,
    "saves": 0,
+   "likes": 0,
    "judged": true
   }
  },
@@ -107,8 +110,8 @@
    "media_count": 5
   },
   "stats": {
-   "checked": "2026-12-02",
-   "age_h": 216,
+   "checked": "2026-12-03",
+   "age_h": 240,
    "reach": 1,
    "views": 1,
    "skip_rate": null,
@@ -116,6 +119,7 @@
    "comments": 0,
    "shares": 0,
    "saves": 0,
+   "likes": 0,
    "judged": true
   }
  },
@@ -136,8 +140,8 @@
   "media_id": "18382658548240817",
   "posted_at": "2026-11-26T17:49:41Z",
   "stats": {
-   "checked": "2026-12-02",
-   "age_h": 144,
+   "checked": "2026-12-03",
+   "age_h": 168,
    "reach": 7,
    "views": 9,
    "skip_rate": 0.857,
@@ -145,6 +149,7 @@
    "comments": 0,
    "shares": 0,
    "saves": 0,
+   "likes": 1,
    "judged": true
   }
  },
@@ -223,8 +228,8 @@
   "posted_at": "2026-11-28 ~12:00 UTC",
   "trial_b": "refused by Instagram (too few followers); ig/mila-maps-b.mp4 kept, unused",
   "stats": {
-   "checked": "2026-12-02",
-   "age_h": 102,
+   "checked": "2026-12-03",
+   "age_h": 126,
    "reach": 106,
    "views": 119,
    "skip_rate": 0.673,
@@ -232,6 +237,7 @@
    "comments": 0,
    "shares": 0,
    "saves": 0,
+   "likes": 1,
    "judged": true
   }
  },
@@ -251,8 +257,8 @@
   "media_id": "18080307113438432",
   "posted_at": "2026-11-29 ~11:56 UTC",
   "stats": {
-   "checked": "2026-12-02",
-   "age_h": 78,
+   "checked": "2026-12-03",
+   "age_h": 102,
    "reach": 3,
    "views": 5,
    "skip_rate": 0.75,
@@ -260,6 +266,7 @@
    "comments": 0,
    "shares": 0,
    "saves": 0,
+   "likes": 0,
    "judged": true
   }
  },
@@ -281,8 +288,8 @@
   "media_id": "17999593347108614",
   "posted_at": "2026-11-30T17:52Z",
   "stats": {
-   "checked": "2026-12-02",
-   "age_h": 48,
+   "checked": "2026-12-03",
+   "age_h": 72,
    "reach": 97,
    "views": 117,
    "skip_rate": 0.627,
@@ -290,6 +297,7 @@
    "comments": 0,
    "shares": 0,
    "saves": 0,
+   "likes": 1,
    "judged": true
   }
  },
@@ -333,8 +341,8 @@
   "media_id": "18110483987636577",
   "posted_at": "2026-12-01T17:48:58+0000",
   "stats": {
-   "checked": "2026-12-02",
-   "age_h": 24,
+   "checked": "2026-12-03",
+   "age_h": 48,
    "reach": 21,
    "views": 25,
    "skip_rate": 0.905,
@@ -342,7 +350,8 @@
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "judged": false
+   "likes": 1,
+   "judged": true
   }
  },
  {
@@ -357,7 +366,20 @@
   "status": "posted",
   "experiment": "E12: format = chat/POV meme (graphics only: illustrative group chat as frame 1 with hook text, punch card, real map, yes/no self-identification prompt) vs E11 no-plan (AI people video as frame 1). 0 credits, no AI people. Metrics: skip, reach, shares, comments.",
   "media_id": "18112322957353946",
-  "posted_at": "2026-12-02T17:54Z"
+  "posted_at": "2026-12-02T17:54Z",
+  "stats": {
+   "checked": "2026-12-03",
+   "age_h": 24,
+   "reach": 17,
+   "views": 18,
+   "skip_rate": 1.0,
+   "avg_watch_s": 1.419,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "likes": 1,
+   "judged": false
+  }
  },
  {
   "date": "2026-12-03",
