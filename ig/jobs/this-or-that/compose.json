@@ -1,0 +1,10 @@
+{"out": "ig/this-or-that",
+ "segments": [
+  {"src": "ig/jobs/this-or-that/hook.mp4", "dur": 1.6},
+  {"src": "ig/jobs/this-or-that/qa.mp4", "dur": 2.0},
+  {"src": "ig/jobs/this-or-that/qb.mp4", "dur": 2.0},
+  {"src": "ig/jobs/this-or-that/zoom.mp4", "dur": 2.4},
+  {"src": "ig/jobs/this-or-that/ask.mp4", "dur": 2.6},
+  {"src": "ig/jobs/this-or-that/end.mp4", "dur": 1.9}],
+ "music": "ig/jobs/this-or-that/music.mp3", "music_vol": [[0, 0.85]],
+ "blip_at": [0.05, 1.6, 3.6, 5.6, 8.0, 8.36, 10.6], "cover_at": 0.7}

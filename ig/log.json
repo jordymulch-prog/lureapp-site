@@ -396,5 +396,21 @@
   "note": "0-credit version of photo-dump: Higgsfield refused all generations ('daily generation limit for your grace period'; balance 9.41 credits, starter plan). No AI people -> no AI label. Different kind from yesterday's chat-meme (scoreboard vs chat). App claim as in chat-meme: live map of spots + friends who share their location.",
   "media_id": "18224702242357490",
   "posted_at": "2026-12-03T17:53Z"
+ },
+ {
+  "date": "2026-12-04",
+  "plan": "this-or-that",
+  "format": "reel",
+  "title": "Friday night. Two spots. Pick one.",
+  "caption": "Friday night. Two spots. Pick one.\n\nA. Blauwe Theehuis: round café in the middle of Vondelpark.\nB. 't Mandje: one of the oldest gay bars in Amsterdam, on the Zeedijk.\n\nBoth are on the live Lure map, with a tip from our team, and you see which friends are out (the ones who share it).\n\nFriday: A or B? Comment the letter.\n\nFree on iPhone · link in bio\n\n#amsterdam #fridaynight #studentlife #goingout #lureapp",
+  "file": "ig/this-or-that.mp4",
+  "cover": "ig/this-or-that.jpg",
+  "credits": 0,
+  "status": "ready",
+  "ready_for": "2026-12-04",
+  "experiment": "E14: two real spots (A/B) instead of three (side-quests), big hook card first, letter prompt. Compare with side-quests-2 (reach 97, skip 62.7 %). Metrics: skip, reach, comments.",
+  "spots": "Blauwe Theehuis, 't Mandje (public.venues, Amsterdam, team tips verbatim; no opening-hours claim)",
+  "ai_label": false,
+  "note": "Made 3 Dec (rule 6) because Higgsfield is blocked; swapped with friday-people. No AI people -> no AI label. scenes.py quest card got an optional 'mis' label."
  }
 ]

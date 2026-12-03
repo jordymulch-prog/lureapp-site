@@ -1,0 +1,8 @@
+{"dir": "ig/jobs/this-or-that", "scenes": [
+ {"id": "hook", "type": "card", "dur": 1.6, "title": "Friday night.\nTwo spots.\nPick [one].", "size": 124},
+ {"id": "qa", "type": "quest", "dur": 2.0, "n": "A", "mis": "OPTION A", "name": "Blauwe Theehuis", "cat": "Café in Vondelpark", "tip": "Round café in the middle of Vondelpark. Great terrace when the sun is out.", "fx": 0.35, "fy": 0.6, "color": "#3DD6C4", "size": 76},
+ {"id": "qb", "type": "quest", "dur": 2.0, "n": "B", "mis": "OPTION B", "name": "'t Mandje", "cat": "Bar on the Zeedijk", "tip": "One of the oldest gay bars in Amsterdam, on the Zeedijk.", "fx": 0.6, "fy": 0.4, "color": "#FF6A3D"},
+ {"id": "zoom", "type": "mapzoom", "dur": 2.4, "shot": "appstore/lure-appstore-1-map.png", "title": "Both on the [Lure map].", "sub": "Plus which friends are out (who share it)."},
+ {"id": "ask", "type": "ab", "dur": 2.6, "a": "A", "b": "B", "title": "Friday: [A] or B?", "sub": "Comment the letter 👇"},
+ {"id": "end", "type": "end", "dur": 1.9, "title": "Plan. Post. Meet.", "sub": "Free on iPhone"}
+]}

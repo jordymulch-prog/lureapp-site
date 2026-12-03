@@ -316,7 +316,7 @@ body{{background:#0C0B12;overflow:hidden}}
 .tip{{position:absolute;top:1180px;left:70px;right:70px;text-align:center;background:#fff;color:#0C0B12;border-radius:34px;padding:30px 36px;font-weight:700;font-size:54px;line-height:1.12;box-shadow:0 18px 50px rgba(0,0,0,.45)}}
 .tip small{{display:block;font-size:30px;letter-spacing:4px;color:#FF6A3D;margin-bottom:8px}}
 </style></head><body><div class="map"></div><div class="pin"></div>
-<div class="mis">SIDE QUEST {esc(s.get('n'))}/{esc(s.get('of', '3'))}</div>
+<div class="mis">{esc(s.get('mis') or ('SIDE QUEST ' + str(s.get('n')) + '/' + str(s.get('of', '3'))))}</div>
 <div class="ch"><div class="badge">{esc(s.get('n'))}</div><div><b>{esc(s.get('name'))}</b><span>{esc(s.get('cat'))}</span></div></div>
 <div class="tip"><small>LURE TEAM TIP</small>{esc(s.get('tip'))}</div></body></html>"""
 
