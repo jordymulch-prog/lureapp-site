@@ -369,8 +369,10 @@
   "cover": "ig/pre-drinks.jpg",
   "credits": 0,
   "experiment": "E9: opinion/debate prompt ('Pre-drinks > the night. Agree or disagree?') vs question prompts (0 comments on all 12 posts). Format: hot-take scoreboard (graphics only, new scenes.py type 'versus'), hook card as frame 1. Metrics: comments per reach, skip, reach.",
-  "status": "posted_pending",
+  "status": "posted",
   "ai_label": false,
-  "note": "0-credit version of photo-dump: Higgsfield refused all generations ('daily generation limit for your grace period'; balance 9.41 credits, starter plan). No AI people -> no AI label. Different kind from yesterday's chat-meme (scoreboard vs chat). App claim as in chat-meme: live map of spots + friends who share their location."
+  "note": "0-credit version of photo-dump: Higgsfield refused all generations ('daily generation limit for your grace period'; balance 9.41 credits, starter plan). No AI people -> no AI label. Different kind from yesterday's chat-meme (scoreboard vs chat). App claim as in chat-meme: live map of spots + friends who share their location.",
+  "media_id": "18224702242357490",
+  "posted_at": "2026-12-03T17:53Z"
  }
 ]
