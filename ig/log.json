@@ -358,5 +358,19 @@
   "experiment": "E12: format = chat/POV meme (graphics only: illustrative group chat as frame 1 with hook text, punch card, real map, yes/no self-identification prompt) vs E11 no-plan (AI people video as frame 1). 0 credits, no AI people. Metrics: skip, reach, shares, comments.",
   "media_id": "18112322957353946",
   "posted_at": "2026-12-02T17:54Z"
+ },
+ {
+  "date": "2026-12-03",
+  "plan": "photo-dump",
+  "format": "reel",
+  "title": "Hot take: Pre-drinks > the actual night.",
+  "caption": "Hot take: pre-drinks > the actual night.\n\nYour own playlist, no queue, you can actually hear each other. Then someone asks “so where are we going?” and the night starts.\n\nThat part is easy in Lure: open the live map of Amsterdam and see the spots, and where your friends already are (the ones who share it).\n\nPre-drinks > the night. Agree or disagree?\n\nFree on iPhone · link in bio\n\n#predrinks #amsterdam #studentlife #goingout #nightout #lureapp",
+  "file": "ig/pre-drinks.mp4",
+  "cover": "ig/pre-drinks.jpg",
+  "credits": 0,
+  "experiment": "E9: opinion/debate prompt ('Pre-drinks > the night. Agree or disagree?') vs question prompts (0 comments on all 12 posts). Format: hot-take scoreboard (graphics only, new scenes.py type 'versus'), hook card as frame 1. Metrics: comments per reach, skip, reach.",
+  "status": "posted_pending",
+  "ai_label": false,
+  "note": "0-credit version of photo-dump: Higgsfield refused all generations ('daily generation limit for your grace period'; balance 9.41 credits, starter plan). No AI people -> no AI label. Different kind from yesterday's chat-meme (scoreboard vs chat). App claim as in chat-meme: live map of spots + friends who share their location."
  }
 ]

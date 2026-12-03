@@ -11,6 +11,7 @@ scenes.json: {"dir": "ig/jobs/<name>", "scenes": [
   {"id": "ab",    "type": "ab", "dur": 2.0, "a": "A", "b": "B", "title": "Comment the [letter]", "sub": "..."},  # kinetic comment prompt
   {"id": "h1",    "type": "hud", "big": "Top text", "mission": "Pick tonight's spot", "letter": "A", "name": "Spot", "tip": "tip"},  # own game-style HUD, real Lure map as minimap
   {"id": "q1",    "type": "quest", "dur": 1.7, "n": "1", "name": "Spot", "cat": "Bar", "tip": "real team tip", "fx": 0.4, "fy": 0.5},  # side-quest card on the real map
+  {"id": "vs",    "type": "versus", "dur": 4.0, "top": "Hot take:", "a": "PRE-DRINKS", "b": "THE NIGHT", "rows": [{"k": "Music", "a": "...", "b": "...", "win": "a", "at": 0.3}]},  # hot-take scoreboard
   {"id": "lA",    "type": "label", "letter": "A", "name": "Spot", "tip": "tip", "hook": "optional hook box"}  # transparent PNG
 ]}
 Phone scenes use the real App Store screenshots (the phone part is cropped out and animated).
@@ -248,6 +249,35 @@ h1 em{{font-style:normal;color:#FF6A3D}}
 </style></head><body><h1>{esc(s.get('title')).replace('[', '<em>').replace(']', '</em>')}</h1>{f'<div class="sub">{esc(s["sub"])}</div>' if s.get('sub') else ''}</body></html>"""
 
 
+def versus_html(s):
+    """Hot-take scoreboard: two columns, rows pop in at their 'at' time (s), winner side gets the check.
+    s: {"top": "Hot take:", "a": "PRE-DRINKS", "b": "THE NIGHT", "rows": [{"k": "Music", "a": "your playlist", "b": "same 3 songs", "win": "a", "at": 0.3}]}"""
+    rows = []
+    for r in s.get("rows", []):
+        wa = " win" if r.get("win") == "a" else ""
+        wb = " win" if r.get("win") == "b" else ""
+        rows.append(f'<div class="r" style="animation-delay:{r["at"]}s"><div class="k">{esc(r["k"])}</div>'
+                    f'<div class="c"><div class="v{wa}">{esc(r["a"])}</div><div class="v{wb}">{esc(r["b"])}</div></div></div>')
+    return f"""<html><head><style>{BASE}
+body{{background:{s.get('bg', '#0C0B12')}}}
+.top{{position:absolute;top:120px;left:50px;right:50px;text-align:center;font-weight:700;font-size:88px;line-height:1.02}}
+.top em{{font-style:normal;color:#FF6A3D}}
+.hd{{position:absolute;top:400px;left:50px;right:50px;display:flex;gap:24px}}
+.hd div{{flex:1;text-align:center;font-weight:700;font-size:50px;padding:22px 0;border-radius:28px}}
+.hd .a{{background:#FF6A3D;color:#1A0B05}}.hd .b{{background:#2E2D3A;color:#fff}}
+.list{{position:absolute;top:560px;left:50px;right:50px;display:flex;flex-direction:column;gap:30px}}
+.r{{opacity:0;animation:pop .18s ease-out forwards}}
+.k{{font-size:32px;font-weight:600;color:#9a98a8;text-align:center;margin-bottom:10px;letter-spacing:2px;text-transform:uppercase}}
+.c{{display:flex;gap:24px}}
+.v{{flex:1;text-align:center;font-size:44px;font-weight:600;line-height:1.15;padding:22px 16px;border-radius:28px;background:#1B1A24;color:#cfcdd9}}
+.v.win{{background:#17332F;color:#3DD6C4;font-weight:700}}
+.v.win::after{{content:" \\2713"}}
+@keyframes pop{{from{{opacity:0;transform:scale(.85) translateY(20px)}}to{{opacity:1;transform:none}}}}
+</style></head><body><div class="top">{esc(s.get('top')).replace('[', '<em>').replace(']', '</em>')}</div>
+<div class="hd"><div class="a">{esc(s.get('a', 'A'))}</div><div class="b">{esc(s.get('b', 'B'))}</div></div>
+<div class="list">{''.join(rows)}</div></body></html>"""
+
+
 def phonestill_html(s):
     """The real app screenshot, no entrance animation (for hard-cut meme edits), slow zoom only."""
     img = crop_phone(s["shot"])
@@ -356,7 +386,7 @@ def main(path):
                 pg.screenshot(path=os.path.join(outdir, s["id"] + ".png"), omit_background=True)
                 pg.close()
                 continue
-            open(page_file, "w").write({"phone": phone_html, "end": end_html, "mapzoom": mapzoom_html, "ab": ab_html, "chat": chat_html, "card": card_html, "phonestill": phonestill_html, "quest": quest_html, "homesafe": homesafe_html}[s["type"]](s))
+            open(page_file, "w").write({"phone": phone_html, "end": end_html, "mapzoom": mapzoom_html, "ab": ab_html, "chat": chat_html, "card": card_html, "phonestill": phonestill_html, "quest": quest_html, "homesafe": homesafe_html, "versus": versus_html}[s["type"]](s))
             ctx = b.new_context(viewport={"width": W, "height": H}, record_video_dir=tmp, record_video_size={"width": W, "height": H})
             pg = ctx.new_page()
             pg.goto("file://" + page_file)

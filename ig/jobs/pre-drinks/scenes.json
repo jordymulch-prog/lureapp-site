@@ -1,0 +1,12 @@
+{"dir": "ig/jobs/pre-drinks", "scenes": [
+ {"id": "hook", "type": "card", "dur": 1.5, "title": "Hot take:\nPre-drinks > the\n[actual night].", "size": 116},
+ {"id": "vs", "type": "versus", "dur": 3.9, "top": "Pre-drinks vs\n[the night]", "a": "PRE-DRINKS", "b": "THE NIGHT",
+  "rows": [{"k": "Music", "a": "your playlist", "b": "same 3 songs", "win": "a", "at": 0.15},
+           {"k": "Queue", "a": "none", "b": "45 min in the cold", "win": "a", "at": 0.95},
+           {"k": "Talking", "a": "you hear each other", "b": "\"WHAT?\"", "win": "a", "at": 1.75},
+           {"k": "Drinks", "a": "already in the fridge", "b": "10 min at the bar", "win": "a", "at": 2.55}]},
+ {"id": "punch", "type": "card", "dur": 1.6, "title": "Until someone asks:\n\"so where are\nwe [going]?\"", "size": 104},
+ {"id": "app", "type": "mapzoom", "dur": 2.8, "shot": "appstore/lure-appstore-1-map.png", "title": "Open Lure. See where\nyour [friends] went.", "sub": "Live map: spots + friends who share it."},
+ {"id": "ask", "type": "card", "dur": 2.8, "title": "Pre-drinks > the night.\n[Agree] or disagree?", "sub": "One word 👇", "size": 100},
+ {"id": "end", "type": "end", "dur": 1.9, "title": "Plan. Post. Meet.", "sub": "Free on iPhone"}
+]}

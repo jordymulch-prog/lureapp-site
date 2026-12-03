@@ -1,0 +1,10 @@
+{"out": "ig/pre-drinks",
+ "segments": [
+  {"src": "ig/jobs/pre-drinks/hook.mp4", "dur": 1.5},
+  {"src": "ig/jobs/pre-drinks/vs.mp4", "dur": 3.9},
+  {"src": "ig/jobs/pre-drinks/punch.mp4", "dur": 1.6},
+  {"src": "ig/jobs/pre-drinks/app.mp4", "dur": 2.8},
+  {"src": "ig/jobs/pre-drinks/ask.mp4", "dur": 2.8},
+  {"src": "ig/jobs/pre-drinks/end.mp4", "dur": 1.9}],
+ "music": "ig/jobs/pre-drinks/music.mp3", "music_vol": [[0, 0.85]],
+ "blip_at": [0.05, 1.5, 1.65, 2.45, 3.25, 4.05, 5.4, 7.0, 9.8, 12.6], "cover_at": 0.7}
