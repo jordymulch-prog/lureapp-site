@@ -41,8 +41,8 @@
    "higgsfield_balance": 90.04
   },
   "stats": {
-   "checked": "2026-12-03",
-   "age_h": 294,
+   "checked": "2026-12-04",
+   "age_h": 316,
    "reach": 81,
    "views": 98,
    "skip_rate": 0.921,
@@ -72,8 +72,8 @@
   },
   "media_id": "18349294801253799",
   "stats": {
-   "checked": "2026-12-03",
-   "age_h": 270,
+   "checked": "2026-12-04",
+   "age_h": 292,
    "reach": 14,
    "views": 16,
    "skip_rate": 0.929,
@@ -110,8 +110,8 @@
    "media_count": 5
   },
   "stats": {
-   "checked": "2026-12-03",
-   "age_h": 240,
+   "checked": "2026-12-04",
+   "age_h": 262,
    "reach": 1,
    "views": 1,
    "skip_rate": null,
@@ -140,8 +140,8 @@
   "media_id": "18382658548240817",
   "posted_at": "2026-11-26T17:49:41Z",
   "stats": {
-   "checked": "2026-12-03",
-   "age_h": 168,
+   "checked": "2026-12-04",
+   "age_h": 190,
    "reach": 7,
    "views": 9,
    "skip_rate": 0.857,
@@ -228,8 +228,8 @@
   "posted_at": "2026-11-28 ~12:00 UTC",
   "trial_b": "refused by Instagram (too few followers); ig/mila-maps-b.mp4 kept, unused",
   "stats": {
-   "checked": "2026-12-03",
-   "age_h": 126,
+   "checked": "2026-12-04",
+   "age_h": 148,
    "reach": 106,
    "views": 119,
    "skip_rate": 0.673,
@@ -257,8 +257,8 @@
   "media_id": "18080307113438432",
   "posted_at": "2026-11-29 ~11:56 UTC",
   "stats": {
-   "checked": "2026-12-03",
-   "age_h": 102,
+   "checked": "2026-12-04",
+   "age_h": 124,
    "reach": 3,
    "views": 5,
    "skip_rate": 0.75,
@@ -288,8 +288,8 @@
   "media_id": "17999593347108614",
   "posted_at": "2026-11-30T17:52Z",
   "stats": {
-   "checked": "2026-12-03",
-   "age_h": 72,
+   "checked": "2026-12-04",
+   "age_h": 94,
    "reach": 97,
    "views": 117,
    "skip_rate": 0.627,
@@ -341,8 +341,8 @@
   "media_id": "18110483987636577",
   "posted_at": "2026-12-01T17:48:58+0000",
   "stats": {
-   "checked": "2026-12-03",
-   "age_h": 48,
+   "checked": "2026-12-04",
+   "age_h": 70,
    "reach": 21,
    "views": 25,
    "skip_rate": 0.905,
@@ -368,8 +368,8 @@
   "media_id": "18112322957353946",
   "posted_at": "2026-12-02T17:54Z",
   "stats": {
-   "checked": "2026-12-03",
-   "age_h": 24,
+   "checked": "2026-12-04",
+   "age_h": 46,
    "reach": 17,
    "views": 18,
    "skip_rate": 1.0,
@@ -378,7 +378,7 @@
    "shares": 0,
    "saves": 0,
    "likes": 1,
-   "judged": false
+   "judged": true
   }
  },
  {
@@ -395,7 +395,20 @@
   "ai_label": false,
   "note": "0-credit version of photo-dump: Higgsfield refused all generations ('daily generation limit for your grace period'; balance 9.41 credits, starter plan). No AI people -> no AI label. Different kind from yesterday's chat-meme (scoreboard vs chat). App claim as in chat-meme: live map of spots + friends who share their location.",
   "media_id": "18224702242357490",
-  "posted_at": "2026-12-03T17:53Z"
+  "posted_at": "2026-12-03T17:53Z",
+  "stats": {
+   "checked": "2026-12-04",
+   "age_h": 22,
+   "reach": 3,
+   "views": 3,
+   "skip_rate": 1.0,
+   "avg_watch_s": 1.065,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "likes": 0,
+   "judged": false
+  }
  },
  {
   "date": "2026-12-04",
@@ -413,6 +426,35 @@
   "ai_label": false,
   "note": "Made 3 Dec (rule 6) because Higgsfield is blocked; swapped with friday-people. No AI people -> no AI label. scenes.py quest card got an optional 'mis' label.",
   "media_id": "17976157635193010",
-  "posted_at": "2026-12-04T15:48Z"
+  "posted_at": "2026-12-04T15:48Z",
+  "stats": {
+   "checked": "2026-12-04",
+   "age_h": 0,
+   "reach": 0,
+   "views": 0,
+   "skip_rate": null,
+   "avg_watch_s": 0.0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "likes": 0,
+   "judged": false
+  }
+ },
+ {
+  "date": "2026-12-05",
+  "plan": "home-safe-pov",
+  "format": "reel",
+  "title": "“Text me when you’re home.” You, at 3 AM:",
+  "caption": "“Text me when you’re home.” You, at 3 AM: asleep, phone at 1 %, no text.\n\nLure has Get home safe for this: before you walk home, it sends one friend where you are as a map link through WhatsApp or iMessage. One tap on “I’m home” tells them you made it. Lure doesn’t store or track your walk.\n\nBe honest: do you actually text when you’re home? Yes or no.\n\nFree on iPhone · link in bio\n\n#amsterdam #nightout #studentlife #gethomesafe #lureapp",
+  "file": "ig/home-safe-pov.mp4",
+  "cover": "ig/home-safe-pov.jpg",
+  "credits": 0,
+  "status": "ready",
+  "ready_for": "2026-12-05",
+  "experiment": "E15: open-loop setup/payoff hook card (quote line + 'You, at 3 AM:' ending in a colon, payoff after the cut) vs closed statement cards (pre-drinks 'Hot take: ...', this-or-that 'Friday night. Two spots. Pick one.'). Same structure as the two winners (mila-maps / side-quests-2 'GTA 6 map: huge. Amsterdam on a ...:') but without a trend reference. Metrics: skip, avg watch, reach.",
+  "ai_label": false,
+  "facts": "Get home safe texts from src/app/home-safe.tsx (checked 28 Nov): one friend gets a map link via WhatsApp/iMessage, 'I'm home' tap, nothing stored.",
+  "note": "Made 4 Dec (rule 6). Kind = feature POV (different from this-or-that spots). Built locally with scenes.py + compose_local.py, music re-used from home-safe. No AI people -> no AI label. Sinterklaas angle (pakjesavond, 3 spots) moved: same kind as this-or-that."
  }
 ]
