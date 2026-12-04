@@ -406,11 +406,13 @@
   "file": "ig/this-or-that.mp4",
   "cover": "ig/this-or-that.jpg",
   "credits": 0,
-  "status": "ready",
+  "status": "posted",
   "ready_for": "2026-12-04",
   "experiment": "E14: two real spots (A/B) instead of three (side-quests), big hook card first, letter prompt. Compare with side-quests-2 (reach 97, skip 62.7 %). Metrics: skip, reach, comments.",
   "spots": "Blauwe Theehuis, 't Mandje (public.venues, Amsterdam, team tips verbatim; no opening-hours claim)",
   "ai_label": false,
-  "note": "Made 3 Dec (rule 6) because Higgsfield is blocked; swapped with friday-people. No AI people -> no AI label. scenes.py quest card got an optional 'mis' label."
+  "note": "Made 3 Dec (rule 6) because Higgsfield is blocked; swapped with friday-people. No AI people -> no AI label. scenes.py quest card got an optional 'mis' label.",
+  "media_id": "17976157635193010",
+  "posted_at": "2026-12-04T15:48Z"
  }
 ]
