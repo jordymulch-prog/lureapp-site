@@ -72,8 +72,8 @@
   },
   "media_id": "18349294801253799",
   "stats": {
-   "checked": "2026-12-04",
-   "age_h": 292,
+   "checked": "2026-12-05",
+   "age_h": 312,
    "reach": 14,
    "views": 16,
    "skip_rate": 0.929,
@@ -110,8 +110,8 @@
    "media_count": 5
   },
   "stats": {
-   "checked": "2026-12-04",
-   "age_h": 262,
+   "checked": "2026-12-05",
+   "age_h": 282,
    "reach": 1,
    "views": 1,
    "skip_rate": null,
@@ -140,8 +140,8 @@
   "media_id": "18382658548240817",
   "posted_at": "2026-11-26T17:49:41Z",
   "stats": {
-   "checked": "2026-12-04",
-   "age_h": 190,
+   "checked": "2026-12-05",
+   "age_h": 210,
    "reach": 7,
    "views": 9,
    "skip_rate": 0.857,
@@ -228,8 +228,8 @@
   "posted_at": "2026-11-28 ~12:00 UTC",
   "trial_b": "refused by Instagram (too few followers); ig/mila-maps-b.mp4 kept, unused",
   "stats": {
-   "checked": "2026-12-04",
-   "age_h": 148,
+   "checked": "2026-12-05",
+   "age_h": 168,
    "reach": 106,
    "views": 119,
    "skip_rate": 0.673,
@@ -257,8 +257,8 @@
   "media_id": "18080307113438432",
   "posted_at": "2026-11-29 ~11:56 UTC",
   "stats": {
-   "checked": "2026-12-04",
-   "age_h": 124,
+   "checked": "2026-12-05",
+   "age_h": 144,
    "reach": 3,
    "views": 5,
    "skip_rate": 0.75,
@@ -288,8 +288,8 @@
   "media_id": "17999593347108614",
   "posted_at": "2026-11-30T17:52Z",
   "stats": {
-   "checked": "2026-12-04",
-   "age_h": 94,
+   "checked": "2026-12-05",
+   "age_h": 114,
    "reach": 97,
    "views": 117,
    "skip_rate": 0.627,
@@ -341,8 +341,8 @@
   "media_id": "18110483987636577",
   "posted_at": "2026-12-01T17:48:58+0000",
   "stats": {
-   "checked": "2026-12-04",
-   "age_h": 70,
+   "checked": "2026-12-05",
+   "age_h": 90,
    "reach": 21,
    "views": 25,
    "skip_rate": 0.905,
@@ -368,8 +368,8 @@
   "media_id": "18112322957353946",
   "posted_at": "2026-12-02T17:54Z",
   "stats": {
-   "checked": "2026-12-04",
-   "age_h": 46,
+   "checked": "2026-12-05",
+   "age_h": 66,
    "reach": 17,
    "views": 18,
    "skip_rate": 1.0,
@@ -397,8 +397,8 @@
   "media_id": "18224702242357490",
   "posted_at": "2026-12-03T17:53Z",
   "stats": {
-   "checked": "2026-12-04",
-   "age_h": 22,
+   "checked": "2026-12-05",
+   "age_h": 42,
    "reach": 3,
    "views": 3,
    "skip_rate": 1.0,
@@ -428,16 +428,16 @@
   "media_id": "17976157635193010",
   "posted_at": "2026-12-04T15:48Z",
   "stats": {
-   "checked": "2026-12-04",
-   "age_h": 0,
-   "reach": 0,
-   "views": 0,
-   "skip_rate": null,
-   "avg_watch_s": 0.0,
+   "checked": "2026-12-05",
+   "age_h": 20,
+   "reach": 5,
+   "views": 7,
+   "skip_rate": 1.0,
+   "avg_watch_s": 3.813,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "likes": 0,
+   "likes": 1,
    "judged": false
   }
  },
@@ -475,5 +475,23 @@
   "ready_for": "2026-12-05",
   "media_id": "18133050874831468",
   "posted_at": "2026-12-05T11:53Z"
+ },
+ {
+  "date": "2026-12-06",
+  "plan": "G2",
+  "city": "New York",
+  "pillar": "GTA 6 side quests, world cities (rule 0, Jordy 4 Dec)",
+  "format": "reel",
+  "title": "GTA 6 map: huge. New York on a Sunday:",
+  "caption": "GTA 6 map: huge. New York on a Sunday: 3 side quests from the Lure map.\n\n1. Katz's Delicatessen (dinner)\n2. McSorley's Old Ale House (bar)\n3. Blue Note Jazz Club (live music)\n\nAll three are on the Lure map, and you see which of your friends are out (the ones who share it).\n\n1, 2 or 3? Comment the number.\n\nFree on iPhone · link in bio\n\n#nyc #newyork #gta6 #sundayfunday #studentlife #lureapp",
+  "file": "ig/g2-nyc.mp4",
+  "cover": "ig/g2-nyc.jpg",
+  "credits": 0,
+  "experiment": "Rule 0 G2: same format as G1; only change = city (New York) + day line. Metrics: reach, skip, avg watch, comments per city.",
+  "spots": "Katz's Delicatessen (dinner), McSorley's Old Ale House (bar), Blue Note Jazz Club (livemusic): public.venues city='New York', hidden=false; no tip/hood/hours in DB.",
+  "note": "Made 5 Dec (rule 6). Frames checked. No AI people -> no AI label.",
+  "status": "ready",
+  "ready_for": "2026-12-06",
+  "media_id": null
  }
 ]
