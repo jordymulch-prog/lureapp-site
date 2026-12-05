@@ -471,8 +471,9 @@
   "experiment": "Rule 0 G1: first world-city post in the winning side-quests format. Only change vs side-quests-2: the city (London instead of Amsterdam) + day line; no team tips exist for London, so name + type (+ hood) as in the DB. Metrics: reach, skip, avg watch, comments.",
   "spots": "The George Tavern (bar), The London Cocktail Club (cocktails), Electric Ballroom (club, hood Camden): public.venues city=London, hidden=false; no tip/hours in DB, so no tip and no 'open tonight' claim.",
   "note": "Quest backgrounds use the real Lure map texture, slightly blurred (blur 5px) so it is not read as London streets. No AI people -> no AI label.",
-  "status": "ready",
+  "status": "posted",
   "ready_for": "2026-12-05",
-  "media_id": null
+  "media_id": "18133050874831468",
+  "posted_at": "2026-12-05T11:53Z"
  }
 ]
