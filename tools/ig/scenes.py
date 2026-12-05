@@ -302,9 +302,16 @@ def quest_html(s):
     out = os.path.join(tempfile.gettempdir(), "questmap.png")
     im.crop((0, int(h * 0.30), w, int(h * 0.75))).save(out)
     fx, fy = s.get("fx", 0.5), s.get("fy", 0.5)
+    # Team tip only when the database has one (verbatim); otherwise only the place as in the DB (hood/city), never invented.
+    if s.get("tip"):
+        tipbox = f'<div class="tip"><small>LURE TEAM TIP</small>{esc(s.get("tip"))}</div>'
+    elif s.get("where"):
+        tipbox = f'<div class="tip"><small>ON THE LURE MAP</small>{esc(s.get("where"))}</div>'
+    else:
+        tipbox = ""
     return f"""<html><head><style>{BASE}
 body{{background:#0C0B12;overflow:hidden}}
-.map{{position:absolute;left:-40%;top:-10%;width:180%;height:120%;background:url(file://{out}) {fx*100}% {fy*100}%/cover;filter:saturate(1.2) brightness(.55);animation:drift {s['dur']}s linear both}}
+.map{{position:absolute;left:-40%;top:-10%;width:180%;height:120%;background:url(file://{out}) {fx*100}% {fy*100}%/cover;filter:saturate(1.2) brightness(.55) blur({s.get('blur', 0)}px);animation:drift {s['dur']}s linear both}}
 @keyframes drift{{from{{transform:scale(1.15) translate(0,0)}}to{{transform:scale(1.25) translate(-30px,-20px)}}}}
 .pin{{position:absolute;left:50%;top:1010px;width:100px;height:100px;margin-left:-50px;border-radius:50%;background:{s.get('color', '#FF6A3D')};border:12px solid #fff;animation:pulse .7s infinite}}
 @keyframes pulse{{0%{{box-shadow:0 0 0 0 rgba(255,255,255,.7)}}100%{{box-shadow:0 0 0 80px rgba(255,255,255,0)}}}}
@@ -318,7 +325,7 @@ body{{background:#0C0B12;overflow:hidden}}
 </style></head><body><div class="map"></div><div class="pin"></div>
 <div class="mis">{esc(s.get('mis') or ('SIDE QUEST ' + str(s.get('n')) + '/' + str(s.get('of', '3'))))}</div>
 <div class="ch"><div class="badge">{esc(s.get('n'))}</div><div><b>{esc(s.get('name'))}</b><span>{esc(s.get('cat'))}</span></div></div>
-<div class="tip"><small>LURE TEAM TIP</small>{esc(s.get('tip'))}</div></body></html>"""
+{tipbox}</body></html>"""
 
 
 def homesafe_html(s):

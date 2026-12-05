@@ -1,0 +1,6 @@
+{"out": "ig/g1-london",
+ "segments": [
+  {"src": "ig/jobs/g1-london/hook.mp4", "dur": 2.0}, {"src": "ig/jobs/g1-london/q1.mp4", "dur": 1.8}, {"src": "ig/jobs/g1-london/q2.mp4", "dur": 1.8}, {"src": "ig/jobs/g1-london/q3.mp4", "dur": 1.8},
+  {"src": "ig/jobs/g1-london/zoom.mp4", "dur": 2.2}, {"src": "ig/jobs/g1-london/ask.mp4", "dur": 2.6}, {"src": "ig/jobs/g1-london/end.mp4", "dur": 1.9}],
+ "music": "ig/jobs/g1-london/music.mp3", "music_vol": [[0, 0.85]],
+ "blip_at": [0.05, 2.0, 3.8, 5.6, 7.4, 9.6], "cover_at": 2.9}

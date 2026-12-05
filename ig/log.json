@@ -450,11 +450,29 @@
   "file": "ig/home-safe-pov.mp4",
   "cover": "ig/home-safe-pov.jpg",
   "credits": 0,
-  "status": "ready",
+  "status": "shelved",
   "ready_for": "2026-12-05",
   "experiment": "E15: open-loop setup/payoff hook card (quote line + 'You, at 3 AM:' ending in a colon, payoff after the cut) vs closed statement cards (pre-drinks 'Hot take: ...', this-or-that 'Friday night. Two spots. Pick one.'). Same structure as the two winners (mila-maps / side-quests-2 'GTA 6 map: huge. Amsterdam on a ...:') but without a trend reference. Metrics: skip, avg watch, reach.",
   "ai_label": false,
   "facts": "Get home safe texts from src/app/home-safe.tsx (checked 28 Nov): one friend gets a map link via WhatsApp/iMessage, 'I'm home' tap, nothing stored.",
-  "note": "Made 4 Dec (rule 6). Kind = feature POV (different from this-or-that spots). Built locally with scenes.py + compose_local.py, music re-used from home-safe. No AI people -> no AI label. Sinterklaas angle (pakjesavond, 3 spots) moved: same kind as this-or-that."
+  "note": "Made 4 Dec (rule 6). Kind = feature POV (different from this-or-that spots). Built locally with scenes.py + compose_local.py, music re-used from home-safe. No AI people -> no AI label. Sinterklaas angle (pakjesavond, 3 spots) moved: same kind as this-or-that. | 5 Dec: shelved by Jordy's rule 0 (4 Dec): every post is now the GTA 6 side-quests format. NOT posted."
+ },
+ {
+  "date": "2026-12-05",
+  "plan": "G1",
+  "city": "London",
+  "pillar": "GTA 6 side quests, world cities (rule 0, Jordy 4 Dec)",
+  "format": "reel",
+  "title": "GTA 6 map: huge. London on a Saturday night:",
+  "caption": "GTA 6 map: huge. London on a Saturday night: 3 side quests from the Lure map.\n\n1. The George Tavern (bar)\n2. The London Cocktail Club (cocktails)\n3. Electric Ballroom (club, Camden)\n\nAll three are on the Lure map, and you see which of your friends are out (the ones who share it).\n\n1, 2 or 3? Comment the number.\n\nFree on iPhone · link in bio\n\n#london #gta6 #londonnightlife #saturdaynight #studentlife #lureapp",
+  "file": "ig/g1-london.mp4",
+  "cover": "ig/g1-london.jpg",
+  "credits": 0,
+  "experiment": "Rule 0 G1: first world-city post in the winning side-quests format. Only change vs side-quests-2: the city (London instead of Amsterdam) + day line; no team tips exist for London, so name + type (+ hood) as in the DB. Metrics: reach, skip, avg watch, comments.",
+  "spots": "The George Tavern (bar), The London Cocktail Club (cocktails), Electric Ballroom (club, hood Camden): public.venues city=London, hidden=false; no tip/hours in DB, so no tip and no 'open tonight' claim.",
+  "note": "Quest backgrounds use the real Lure map texture, slightly blurred (blur 5px) so it is not read as London streets. No AI people -> no AI label.",
+  "status": "ready",
+  "ready_for": "2026-12-05",
+  "media_id": null
  }
 ]

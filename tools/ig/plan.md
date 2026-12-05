@@ -4,6 +4,21 @@
 
 Post the next post in this list that is not yet in `ig/log.json` (match on the "plan" field). After post 10, write a new list of 10 in the same style, based on what performed best (reach, shares, saves, comments in the log), and keep going.
 
+## GTA 6 WORLD SERIES (Jordy 4 Dec, rule 0 in ig/learnings.md: goes above every list below)
+Every post = GTA 6 side-quests format (hook card "GTA 6 map: huge. [City] on a [day]:" → 3 real spots for that city from public.venues (not hidden; tip verbatim if any, else name + type as in the DB) → real Lure map → "1, 2 or 3? Comment the number." → 'Free on iPhone'), 0 credits, ~14 s. Hashtags per city.
+
+| # | date | plan id | city / hook | status |
+|---|---|---|---|---|
+| G1 | Sat 5 Dec | G1 | London on a Saturday night | made 5 Dec |
+| G2 | Sun 6 Dec | G2 | New York on a Sunday | |
+| G3 | Mon 7 Dec | G3 | Paris on a Monday | |
+| G4 | Tue 8 Dec | G4 | Berlin on a Tuesday | |
+| G5 | Wed 9 Dec | G5 | Barcelona on a Wednesday | |
+| G6 | Thu 10 Dec | G6 | Miami on a Thursday | |
+| G7 | Fri 11 Dec | G7 | Tokyo on a Friday | |
+After G7: keep going with other cities (Madrid, Lisbon, Los Angeles, Rome, Milan, Prague, Copenhagen, Dubai, Sydney, Toronto, Rotterdam, now and then Amsterdam); pick the cities with the most reach more often. Variation one thing at a time (city, day, or GTA 6 line such as "GTA 6 has side quests. So does [City] tonight:"). Stop only after 2 posts in a row under 30 reach, and then show Jordy the numbers first.
+DB note (5 Dec): most world cities have exactly 10 visible spots and 0 team tips; only Amsterdam (12) and Groningen (7) have tips. home-safe-pov is SHELVED (not posted).
+
 ## Budget
 Jordy gives max **200 Higgsfield credits per month**. Up to 20 Nov, 110 were used; about 90 are left until 20 Dec. Before generating, check the balance and the estimate. If a post would leave less than the credits needed for the remaining planned crew videos, make the cheaper version (real app, design, one shot instead of three). Never buy credits.
 
