@@ -10,8 +10,8 @@ Every post = GTA 6 side-quests format (hook card "GTA 6 map: huge. [City] on a [
 | # | date | plan id | city / hook | status |
 |---|---|---|---|---|
 | G1 | Sat 5 Dec | G1 | London on a Saturday night | DONE 5 Dec 11:53 UTC (media 18133050874831468) |
-| G2 | Sun 6 Dec | G2 | New York on a Sunday | READY (ig/g2-nyc.mp4, made 5 Dec) |
-| G3 | Mon 7 Dec | G3 | Paris on a Monday | |
+| G2 | Sun 6 Dec | G2 | New York on a Sunday | DONE 6 Dec 11:50 UTC (media 18087547004651233) |
+| G3 | Mon 7 Dec | G3 | Paris on a Monday | READY (ig/g3-paris.mp4, made 6 Dec: Harry's Bar, La Maroquinerie, Le Bateau phare) |
 | G4 | Tue 8 Dec | G4 | Berlin on a Tuesday | |
 | G5 | Wed 9 Dec | G5 | Barcelona on a Wednesday | |
 | G6 | Thu 10 Dec | G6 | Miami on a Thursday | |

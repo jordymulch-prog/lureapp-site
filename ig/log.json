@@ -228,16 +228,18 @@
     "posted_at": "2026-11-28 ~12:00 UTC",
     "trial_b": "refused by Instagram (too few followers); ig/mila-maps-b.mp4 kept, unused",
     "stats": {
-      "checked": "2026-12-05",
-      "age_h": 168,
-      "reach": 106,
-      "views": 119,
-      "skip_rate": 0.673,
-      "avg_watch_s": 3.043,
+      "checked": "2026-12-06",
+      "age_h": 192,
+      "reach": 107,
+      "views": 120,
+      "skip_rate": 0.667,
+      "avg_watch_s": 3.07,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "likes": 1,
+      "follows": 0,
+      "profile_visits": 0,
       "judged": true
     }
   },
@@ -257,8 +259,8 @@
     "media_id": "18080307113438432",
     "posted_at": "2026-11-29 ~11:56 UTC",
     "stats": {
-      "checked": "2026-12-05",
-      "age_h": 144,
+      "checked": "2026-12-06",
+      "age_h": 168,
       "reach": 3,
       "views": 5,
       "skip_rate": 0.75,
@@ -267,6 +269,8 @@
       "shares": 0,
       "saves": 0,
       "likes": 0,
+      "follows": 0,
+      "profile_visits": 0,
       "judged": true
     }
   },
@@ -288,8 +292,8 @@
     "media_id": "17999593347108614",
     "posted_at": "2026-11-30T17:52Z",
     "stats": {
-      "checked": "2026-12-05",
-      "age_h": 114,
+      "checked": "2026-12-06",
+      "age_h": 138,
       "reach": 97,
       "views": 117,
       "skip_rate": 0.627,
@@ -298,6 +302,8 @@
       "shares": 0,
       "saves": 0,
       "likes": 1,
+      "follows": 0,
+      "profile_visits": 0,
       "judged": true
     }
   },
@@ -341,8 +347,8 @@
     "media_id": "18110483987636577",
     "posted_at": "2026-12-01T17:48:58+0000",
     "stats": {
-      "checked": "2026-12-05",
-      "age_h": 90,
+      "checked": "2026-12-06",
+      "age_h": 114,
       "reach": 21,
       "views": 25,
       "skip_rate": 0.905,
@@ -351,6 +357,8 @@
       "shares": 0,
       "saves": 0,
       "likes": 1,
+      "follows": 0,
+      "profile_visits": 0,
       "judged": true
     }
   },
@@ -368,8 +376,8 @@
     "media_id": "18112322957353946",
     "posted_at": "2026-12-02T17:54Z",
     "stats": {
-      "checked": "2026-12-05",
-      "age_h": 66,
+      "checked": "2026-12-06",
+      "age_h": 90,
       "reach": 17,
       "views": 18,
       "skip_rate": 1.0,
@@ -378,6 +386,8 @@
       "shares": 0,
       "saves": 0,
       "likes": 1,
+      "follows": 0,
+      "profile_visits": 0,
       "judged": true
     }
   },
@@ -397,8 +407,8 @@
     "media_id": "18224702242357490",
     "posted_at": "2026-12-03T17:53Z",
     "stats": {
-      "checked": "2026-12-05",
-      "age_h": 42,
+      "checked": "2026-12-06",
+      "age_h": 66,
       "reach": 3,
       "views": 3,
       "skip_rate": 1.0,
@@ -407,7 +417,9 @@
       "shares": 0,
       "saves": 0,
       "likes": 0,
-      "judged": false
+      "follows": 0,
+      "profile_visits": 0,
+      "judged": true
     }
   },
   {
@@ -428,16 +440,18 @@
     "media_id": "17976157635193010",
     "posted_at": "2026-12-04T15:48Z",
     "stats": {
-      "checked": "2026-12-05",
-      "age_h": 20,
-      "reach": 5,
-      "views": 7,
-      "skip_rate": 1.0,
-      "avg_watch_s": 3.813,
+      "checked": "2026-12-06",
+      "age_h": 44,
+      "reach": 6,
+      "views": 8,
+      "skip_rate": 0.833,
+      "avg_watch_s": 3.73,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "likes": 1,
+      "follows": 0,
+      "profile_visits": 0,
       "judged": false
     }
   },
@@ -474,7 +488,22 @@
     "status": "posted",
     "ready_for": "2026-12-05",
     "media_id": "18133050874831468",
-    "posted_at": "2026-12-05T11:53Z"
+    "posted_at": "2026-12-05T11:53Z",
+    "stats": {
+      "checked": "2026-12-06",
+      "age_h": 24,
+      "reach": 7,
+      "views": 11,
+      "skip_rate": 0.556,
+      "avg_watch_s": 4.06,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "likes": 1,
+      "follows": 0,
+      "profile_visits": 0,
+      "judged": false
+    }
   },
   {
     "date": "2026-12-06",
@@ -494,5 +523,23 @@
     "ready_for": "2026-12-06",
     "media_id": "18087547004651233",
     "posted_at": "2026-12-06T11:50Z"
+  },
+  {
+    "date": "2026-12-07",
+    "plan": "G3",
+    "city": "Paris",
+    "pillar": "GTA 6 side quests, world cities (rule 0, Jordy 4 Dec)",
+    "format": "reel",
+    "title": "GTA 6 map: huge. Paris on a Monday:",
+    "caption": "GTA 6 map: huge. Paris on a Monday: 3 side quests from the Lure map.\n\n1. Harry's Bar (bar)\n2. La Maroquinerie (live music)\n3. Le Bateau phare (club)\n\nAll three are on the Lure map, and you see which of your friends are out (the ones who share it).\n\n1, 2 or 3? Comment the number.\n\nFree on iPhone · link in bio\n\n#paris #parisnightlife #gta6 #studentlife #lureapp",
+    "file": "ig/g3-paris.mp4",
+    "cover": "ig/g3-paris.jpg",
+    "credits": 0,
+    "experiment": "Rule 0 G3: same format as G1/G2; only change = city (Paris) + day line. Metrics: reach, skip, avg watch, comments per city.",
+    "spots": "Harry's Bar (bar), La Maroquinerie (livemusic), Le Bateau phare (club): public.venues city='Paris', hidden=false; no tip/hood in DB; no opening-hours claim.",
+    "note": "Made 6 Dec (rule 6) with scenes.py + compose_local.py, music re-used from G2. Frames checked every 0.5 s. No AI people -> no AI label.",
+    "status": "ready",
+    "ready_for": "2026-12-07",
+    "media_id": null
   }
 ]
