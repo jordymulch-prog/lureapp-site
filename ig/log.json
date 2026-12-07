@@ -538,8 +538,10 @@
     "experiment": "Rule 0 G3: same format as G1/G2; only change = city (Paris) + day line. Metrics: reach, skip, avg watch, comments per city.",
     "spots": "Harry's Bar (bar), La Maroquinerie (livemusic), Le Bateau phare (club): public.venues city='Paris', hidden=false; no tip/hood in DB; no opening-hours claim.",
     "note": "Made 6 Dec (rule 6) with scenes.py + compose_local.py, music re-used from G2. Frames checked every 0.5 s. No AI people -> no AI label.",
-    "status": "ready",
+    "status": "posted",
     "ready_for": "2026-12-07",
-    "media_id": null
+    "media_id": "18147897220593994",
+    "posted_at": "2026-12-07T~11:50Z",
+    "stad": "Paris"
   }
 ]
