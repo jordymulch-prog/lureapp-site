@@ -11,11 +11,15 @@ Every post = GTA 6 side-quests format (hook card "GTA 6 map: huge. [City] on a [
 |---|---|---|---|---|
 | G1 | Sat 5 Dec | G1 | London on a Saturday night | DONE 5 Dec 11:53 UTC (media 18133050874831468) |
 | G2 | Sun 6 Dec | G2 | New York on a Sunday | DONE 6 Dec 11:50 UTC (media 18087547004651233) |
-| G3 | Mon 7 Dec | G3 | Paris on a Monday | READY (ig/g3-paris.mp4, made 6 Dec: Harry's Bar, La Maroquinerie, Le Bateau phare) |
-| G4 | Tue 8 Dec | G4 | Berlin on a Tuesday | |
+| G3 | Mon 7 Dec | G3 | Paris on a Monday | DONE 7 Dec 17:49 UTC (media 18147897220593994) |
+| G4 | Tue 8 Dec | G4 | Berlin on a Tuesday | READY (ig/g4-berlin.mp4, made 7 Dec: Ständige Vertretung, Club der Visionaere, SO36) |
 | G5 | Wed 9 Dec | G5 | Barcelona on a Wednesday | |
 | G6 | Thu 10 Dec | G6 | Miami on a Thursday | |
 | G7 | Fri 11 Dec | G7 | Tokyo on a Friday | |
+| G8 | Sat 12 Dec | G8 | Amsterdam on a Saturday (control: same skeleton as G1-G7, tests whether world cities get less reach than Amsterdam; unused team tips verbatim if left, else name + type) | |
+| G9 | Sun 13 Dec | G9 | New York on a Sunday night (NY = best world city so far, 38 reach early; second NY post, change only the day line) | |
+| G10 | Mon 14 Dec | G10 | Los Angeles on a Monday | |
+| G11 | Tue 15 Dec | G11 | Madrid on a Tuesday | |
 After G7: keep going with other cities (Madrid, Lisbon, Los Angeles, Rome, Milan, Prague, Copenhagen, Dubai, Sydney, Toronto, Rotterdam, now and then Amsterdam); pick the cities with the most reach more often. Variation one thing at a time (city, day, or GTA 6 line such as "GTA 6 has side quests. So does [City] tonight:"). Stop only after 2 posts in a row under 30 reach, and then show Jordy the numbers first.
 DB note (5 Dec): most world cities have exactly 10 visible spots and 0 team tips; only Amsterdam (12) and Groningen (7) have tips. home-safe-pov is SHELVED (not posted).
 
