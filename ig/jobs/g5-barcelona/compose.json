@@ -1,0 +1,6 @@
+{"out": "ig/g5-barcelona",
+ "segments": [
+  {"src": "ig/jobs/g5-barcelona/hook.mp4", "dur": 2.0}, {"src": "ig/jobs/g5-barcelona/q1.mp4", "dur": 1.8}, {"src": "ig/jobs/g5-barcelona/q2.mp4", "dur": 1.8}, {"src": "ig/jobs/g5-barcelona/q3.mp4", "dur": 1.8},
+  {"src": "ig/jobs/g5-barcelona/zoom.mp4", "dur": 2.2}, {"src": "ig/jobs/g5-barcelona/ask.mp4", "dur": 2.6}, {"src": "ig/jobs/g5-barcelona/end.mp4", "dur": 1.9}],
+ "music": "ig/jobs/g5-barcelona/music.mp3", "music_vol": [[0, 0.85]],
+ "blip_at": [0.05, 2.0, 3.8, 5.6, 7.4, 9.6], "cover_at": 2.9}

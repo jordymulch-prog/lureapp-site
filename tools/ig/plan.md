@@ -12,8 +12,8 @@ Every post = GTA 6 side-quests format (hook card "GTA 6 map: huge. [City] on a [
 | G1 | Sat 5 Dec | G1 | London on a Saturday night | DONE 5 Dec 11:53 UTC (media 18133050874831468) |
 | G2 | Sun 6 Dec | G2 | New York on a Sunday | DONE 6 Dec 11:50 UTC (media 18087547004651233) |
 | G3 | Mon 7 Dec | G3 | Paris on a Monday | DONE 7 Dec 17:49 UTC (media 18147897220593994) |
-| G4 | Tue 8 Dec | G4 | Berlin on a Tuesday | READY (ig/g4-berlin.mp4, made 7 Dec: Ständige Vertretung, Club der Visionaere, SO36) |
-| G5 | Wed 9 Dec | G5 | Barcelona on a Wednesday | |
+| G4 | Tue 8 Dec | G4 | Berlin on a Tuesday | DONE 8 Dec 17:48 UTC (media 18135812803915645) |
+| G5 | Wed 9 Dec | G5 | Barcelona on a Wednesday | posting 9 Dec (ig/g5-barcelona.mp4: Bar Thonet Grill Room, 4Gats, Razzmatazz) |
 | G6 | Thu 10 Dec | G6 | Miami on a Thursday | |
 | G7 | Fri 11 Dec | G7 | Tokyo on a Friday | |
 | G8 | Sat 12 Dec | G8 | Amsterdam on a Saturday (control: same skeleton as G1-G7, tests whether world cities get less reach than Amsterdam; unused team tips verbatim if left, else name + type) | |
