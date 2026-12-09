@@ -13,14 +13,16 @@ Every post = GTA 6 side-quests format (hook card "GTA 6 map: huge. [City] on a [
 | G2 | Sun 6 Dec | G2 | New York on a Sunday | DONE 6 Dec 11:50 UTC (media 18087547004651233) |
 | G3 | Mon 7 Dec | G3 | Paris on a Monday | DONE 7 Dec 17:49 UTC (media 18147897220593994) |
 | G4 | Tue 8 Dec | G4 | Berlin on a Tuesday | DONE 8 Dec 17:48 UTC (media 18135812803915645) |
-| G5 | Wed 9 Dec | G5 | Barcelona on a Wednesday | posting 9 Dec (ig/g5-barcelona.mp4: Bar Thonet Grill Room, 4Gats, Razzmatazz) |
-| G6 | Thu 10 Dec | G6 | Miami on a Thursday | |
+| G5 | Wed 9 Dec | G5 | Barcelona on a Wednesday | DONE 9 Dec 17:57 UTC (media 17945732238401525) |
+| G6 | Thu 10 Dec | G6 | Miami on a Thursday | READY (ig/g6-miami.mp4, made 9 Dec: The Regent Cocktail Club, Abbey Brewing Company, Mango's Tropical Cafe Miami Beach) |
 | G7 | Fri 11 Dec | G7 | Tokyo on a Friday | |
-| G8 | Sat 12 Dec | G8 | Amsterdam on a Saturday (control: same skeleton as G1-G7, tests whether world cities get less reach than Amsterdam; unused team tips verbatim if left, else name + type) | |
+| G8 | Sat 12 Dec | G8 | Amsterdam on a Saturday (control: same skeleton as G1-G7, tests whether world cities get less reach than Amsterdam; unused team tips verbatim: still unused = Rijks (dinner), Muziekgebouw (culture), Paradiso (livemusic), Patisserie Holtkamp (bakery); use Rijks, Muziekgebouw, Paradiso. KEY TEST: answers 'city effect or GTA 6 hype fading?') | |
 | G9 | Sun 13 Dec | G9 | New York on a Sunday night (NY = best world city so far, 38 reach early; second NY post, change only the day line) | |
 | G10 | Mon 14 Dec | G10 | Los Angeles on a Monday | |
 | G11 | Tue 15 Dec | G11 | Madrid on a Tuesday | |
 After G7: keep going with other cities (Madrid, Lisbon, Los Angeles, Rome, Milan, Prague, Copenhagen, Dubai, Sydney, Toronto, Rotterdam, now and then Amsterdam); pick the cities with the most reach more often. Variation one thing at a time (city, day, or GTA 6 line such as "GTA 6 has side quests. So does [City] tonight:"). Stop only after 2 posts in a row under 30 reach, and then show Jordy the numbers first.
+POSTING NOTE (9 Dec): push first, then wait until the 'pages build and deployment' run for that commit is completed (gh api repos/jordymulch-prog/lureapp-site/actions/runs?per_page=1) BEFORE the first create_video_post. A too-early try makes lureapp.nl cache the 404 and later tries fail with container ERROR; then add ?v=<date> to video_url and cover_url.
+STOP-CHECK (9 Dec): G3 Paris 16 (judged) + G4 Berlin 28 (24 h, early) = very likely 2 in a row under 30. Numbers sent to Jordy 9 Dec; the series continues unchanged until he decides (no own format switch).
 DB note (5 Dec): most world cities have exactly 10 visible spots and 0 team tips; only Amsterdam (12) and Groningen (7) have tips. home-safe-pov is SHELVED (not posted).
 
 ## Budget
