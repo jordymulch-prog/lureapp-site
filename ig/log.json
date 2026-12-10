@@ -643,9 +643,10 @@
   "credits": 0,
   "experiment": "Rule 0 G6: same format as G1-G5; only change = city (Miami, GTA 6's own setting is Miami-inspired) + day line.",
   "spots": "The Regent Cocktail Club (cocktails), Abbey Brewing Company (bar), Mango's Tropical Cafe Miami Beach (club): public.venues city='Miami', hidden=false; no tip/hood in DB; no opening-hours claim.",
-  "note": "Made 9 Dec (rule 6) with scenes.py + compose_local.py, music re-used from G4. Frames checked every 0.5 s. No AI people -> no AI label. Post only after the Pages deploy of the push is finished.",
-  "status": "ready",
+  "note": "Made 9 Dec (rule 6) with scenes.py + compose_local.py, music re-used from G4. Frames checked every 0.5 s. No AI people -> no AI label. Post only after the Pages deploy of the push is finished. Posted 10 Dec first try with ?v=10dec on both URLs.",
+  "status": "posted",
   "ready_for": "2026-12-10",
-  "media_id": null
+  "media_id": "17867951064693775",
+  "posted_at": "2026-12-10T17:5Z"
  }
 ]
