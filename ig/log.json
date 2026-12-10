@@ -228,18 +228,15 @@
   "posted_at": "2026-11-28 ~12:00 UTC",
   "trial_b": "refused by Instagram (too few followers); ig/mila-maps-b.mp4 kept, unused",
   "stats": {
-   "checked": "2026-12-09",
-   "age_h": 270,
+   "checked": "2026-12-10",
+   "age_h": 294,
    "reach": 107,
    "views": 120,
    "skip_rate": 0.667,
-   "avg_watch_s": 3.07,
+   "avg_watch_s": 3.1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "likes": 1,
-   "follows": null,
-   "profile_visits": null,
    "judged": true
   }
  },
@@ -259,18 +256,15 @@
   "media_id": "18080307113438432",
   "posted_at": "2026-11-29 ~11:56 UTC",
   "stats": {
-   "checked": "2026-12-07",
-   "age_h": 168,
+   "checked": "2026-12-10",
+   "age_h": 270,
    "reach": 3,
    "views": 5,
    "skip_rate": 0.75,
-   "avg_watch_s": 6.38,
+   "avg_watch_s": 6.4,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "likes": 0,
-   "follows": 0,
-   "profile_visits": 0,
    "judged": true
   }
  },
@@ -292,18 +286,15 @@
   "media_id": "17999593347108614",
   "posted_at": "2026-11-30T17:52Z",
   "stats": {
-   "checked": "2026-12-09",
-   "age_h": 216,
+   "checked": "2026-12-10",
+   "age_h": 240,
    "reach": 98,
    "views": 117,
    "skip_rate": 0.627,
-   "avg_watch_s": 3.52,
+   "avg_watch_s": 3.5,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "likes": 1,
-   "follows": null,
-   "profile_visits": null,
    "judged": true
   }
  },
@@ -347,18 +338,15 @@
   "media_id": "18110483987636577",
   "posted_at": "2026-12-01T17:48:58+0000",
   "stats": {
-   "checked": "2026-12-09",
-   "age_h": 192,
+   "checked": "2026-12-10",
+   "age_h": 216,
    "reach": 21,
    "views": 25,
    "skip_rate": 0.905,
-   "avg_watch_s": 1.65,
+   "avg_watch_s": 1.6,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "likes": 1,
-   "follows": null,
-   "profile_visits": null,
    "judged": true
   }
  },
@@ -376,18 +364,15 @@
   "media_id": "18112322957353946",
   "posted_at": "2026-12-02T17:54Z",
   "stats": {
-   "checked": "2026-12-09",
-   "age_h": 168,
+   "checked": "2026-12-10",
+   "age_h": 192,
    "reach": 17,
    "views": 18,
-   "skip_rate": 1.0,
-   "avg_watch_s": 1.42,
+   "skip_rate": 1,
+   "avg_watch_s": 1.4,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "likes": 1,
-   "follows": null,
-   "profile_visits": null,
    "judged": true
   }
  },
@@ -407,18 +392,15 @@
   "media_id": "18224702242357490",
   "posted_at": "2026-12-03T17:53Z",
   "stats": {
-   "checked": "2026-12-09",
-   "age_h": 144,
+   "checked": "2026-12-10",
+   "age_h": 168,
    "reach": 3,
    "views": 3,
-   "skip_rate": 1.0,
-   "avg_watch_s": 1.07,
+   "skip_rate": 1,
+   "avg_watch_s": 1.1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "likes": 0,
-   "follows": null,
-   "profile_visits": null,
    "judged": true
   }
  },
@@ -440,18 +422,15 @@
   "media_id": "17976157635193010",
   "posted_at": "2026-12-04T15:48Z",
   "stats": {
-   "checked": "2026-12-09",
-   "age_h": 122,
+   "checked": "2026-12-10",
+   "age_h": 146,
    "reach": 6,
    "views": 8,
    "skip_rate": 0.833,
-   "avg_watch_s": 3.73,
+   "avg_watch_s": 3.7,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "likes": 1,
-   "follows": null,
-   "profile_visits": null,
    "judged": true
   }
  },
@@ -490,18 +469,15 @@
   "media_id": "18133050874831468",
   "posted_at": "2026-12-05T11:53Z",
   "stats": {
-   "checked": "2026-12-09",
-   "age_h": 102,
+   "checked": "2026-12-10",
+   "age_h": 126,
    "reach": 14,
    "views": 17,
    "skip_rate": 0.786,
-   "avg_watch_s": 2.98,
+   "avg_watch_s": 3.0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "likes": 1,
-   "follows": null,
-   "profile_visits": null,
    "judged": true
   }
  },
@@ -524,8 +500,8 @@
   "media_id": "18087547004651233",
   "posted_at": "2026-12-06T11:50Z",
   "stats": {
-   "checked": "2026-12-09",
-   "age_h": 78,
+   "checked": "2026-12-10",
+   "age_h": 102,
    "reach": 38,
    "views": 42,
    "skip_rate": 0.846,
@@ -533,9 +509,6 @@
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "likes": 1,
-   "follows": null,
-   "profile_visits": null,
    "judged": true
   }
  },
@@ -559,18 +532,15 @@
   "posted_at": "2026-12-07T17:49Z",
   "stad": "Paris",
   "stats": {
-   "checked": "2026-12-09",
-   "age_h": 48,
+   "checked": "2026-12-10",
+   "age_h": 72,
    "reach": 16,
    "views": 20,
    "skip_rate": 0.813,
-   "avg_watch_s": 2.07,
+   "avg_watch_s": 2.1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "likes": 1,
-   "follows": null,
-   "profile_visits": null,
    "judged": true
   }
  },
@@ -594,19 +564,16 @@
   "media_id": "18135812803915645",
   "posted_at": "2026-12-08T17:48Z",
   "stats": {
-   "checked": "2026-12-09",
-   "age_h": 24,
+   "checked": "2026-12-10",
+   "age_h": 48,
    "reach": 28,
    "views": 29,
    "skip_rate": 0.929,
-   "avg_watch_s": 1.62,
+   "avg_watch_s": 1.6,
    "comments": 0,
    "shares": 0,
    "saves": 1,
-   "likes": 1,
-   "follows": null,
-   "profile_visits": null,
-   "judged": false
+   "judged": true
   }
  },
  {
@@ -627,7 +594,19 @@
   "status": "posted",
   "ready_for": "2026-12-09",
   "media_id": "17945732238401525",
-  "posted_at": "2026-12-09T17:57Z"
+  "posted_at": "2026-12-09T17:57Z",
+  "stats": {
+   "checked": "2026-12-10",
+   "age_h": 24,
+   "reach": 2,
+   "views": 3,
+   "skip_rate": 1,
+   "avg_watch_s": 0.9,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "judged": false
+  }
  },
  {
   "date": "2026-12-10",
@@ -647,6 +626,37 @@
   "status": "posted",
   "ready_for": "2026-12-10",
   "media_id": "17867951064693775",
-  "posted_at": "2026-12-10T17:5Z"
+  "posted_at": "2026-12-10T17:51Z",
+  "stats": {
+   "checked": "2026-12-10",
+   "age_h": 0,
+   "reach": 0,
+   "views": 0,
+   "skip_rate": 0,
+   "avg_watch_s": 0.0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "judged": false
+  }
+ },
+ {
+  "date": "2026-12-11",
+  "plan": "G7",
+  "city": "Amsterdam",
+  "stad": "Amsterdam",
+  "pillar": "GTA 6 side quests (rule 0); city control",
+  "format": "reel",
+  "title": "GTA 6 map: huge. Amsterdam on a Friday:",
+  "caption": "GTA 6 map: huge. Amsterdam on a Friday: 3 side quests from the Lure map.\n\n1. Rijks (dinner): the restaurant of the Rijksmuseum.\n2. Muziekgebouw (culture): concert hall on the IJ, with a view over the water.\n3. Paradiso (live music): iconic concert venue in a former church.\n\nAll three are on the Lure map, and you see which of your friends are out (the ones who share it).\n\n1, 2 or 3? Comment the number.\n\nFree on iPhone · link in bio\n\n#amsterdam #amsterdamnightlife #gta6 #studentlife #lureapp",
+  "file": "ig/g7-amsterdam.mp4",
+  "cover": "ig/g7-amsterdam.jpg",
+  "credits": 0,
+  "experiment": "Amsterdam control moved up from G8 (12 Dec) to G7 (11 Dec): identical skeleton, music and scenes as G1-G6; only change = city Amsterdam (+ team tips, which only Amsterdam has). Answers: city effect (~100 again) or format/hook aged (<30 again).",
+  "spots": "Rijks (dinner), Muziekgebouw (culture), Paradiso (livemusic): public.venues city='Amsterdam', hidden=false, team tips verbatim from DB (checked 10 Dec).",
+  "note": "Made 10 Dec with scenes.py + compose_local.py (same music as every post since mila-maps). Frames checked every 0.5 s. No AI people. Post with ?v=<date> on both URLs.",
+  "status": "ready",
+  "ready_for": "2026-12-11",
+  "media_id": null
  }
 ]

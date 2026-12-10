@@ -14,9 +14,9 @@ Every post = GTA 6 side-quests format (hook card "GTA 6 map: huge. [City] on a [
 | G3 | Mon 7 Dec | G3 | Paris on a Monday | DONE 7 Dec 17:49 UTC (media 18147897220593994) |
 | G4 | Tue 8 Dec | G4 | Berlin on a Tuesday | DONE 8 Dec 17:48 UTC (media 18135812803915645) |
 | G5 | Wed 9 Dec | G5 | Barcelona on a Wednesday | DONE 9 Dec 17:57 UTC (media 17945732238401525) |
-| G6 | Thu 10 Dec | G6 | Miami on a Thursday | READY (ig/g6-miami.mp4, made 9 Dec: The Regent Cocktail Club, Abbey Brewing Company, Mango's Tropical Cafe Miami Beach) |
-| G7 | Fri 11 Dec | G7 | Tokyo on a Friday | |
-| G8 | Sat 12 Dec | G8 | Amsterdam on a Saturday (control: same skeleton as G1-G7, tests whether world cities get less reach than Amsterdam; unused team tips verbatim: still unused = Rijks (dinner), Muziekgebouw (culture), Paradiso (livemusic), Patisserie Holtkamp (bakery); use Rijks, Muziekgebouw, Paradiso. KEY TEST: answers 'city effect or GTA 6 hype fading?') | |
+| G6 | Thu 10 Dec | G6 | Miami on a Thursday | POSTED 10 Dec 17:51 UTC (media 17867951064693775) |
+| G7 | Fri 11 Dec | G7 | **Amsterdam on a Friday (control, moved up from G8 on 10 Dec)**: Rijks, Muziekgebouw, Paradiso with team tips verbatim. KEY TEST: city effect or format aged? | READY (ig/g7-amsterdam.mp4) |
+| G8 | Sat 12 Dec | G8 | Tokyo on a Saturday night (was G7). If G7 Amsterdam is ~100 again: world cities are the problem → propose to Jordy more Amsterdam/NL + English-speaking cities. If G7 also <30: the template has aged → first test: fresh visuals for the reused scenes (new map crop/zoom/ask/end design, new music), same skeleton | |
 | G9 | Sun 13 Dec | G9 | New York on a Sunday night (NY = best world city so far, 38 reach early; second NY post, change only the day line) | |
 | G10 | Mon 14 Dec | G10 | Los Angeles on a Monday | |
 | G11 | Tue 15 Dec | G11 | Madrid on a Tuesday | |
