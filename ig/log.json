@@ -654,9 +654,10 @@
   "credits": 0,
   "experiment": "Amsterdam control moved up from G8 (12 Dec) to G7 (11 Dec): identical skeleton, music and scenes as G1-G6; only change = city Amsterdam (+ team tips, which only Amsterdam has). Answers: city effect (~100 again) or format/hook aged (<30 again).",
   "spots": "Rijks (dinner), Muziekgebouw (culture), Paradiso (livemusic): public.venues city='Amsterdam', hidden=false, team tips verbatim from DB (checked 10 Dec).",
-  "note": "Made 10 Dec with scenes.py + compose_local.py (same music as every post since mila-maps). Frames checked every 0.5 s. No AI people. Post with ?v=<date> on both URLs.",
-  "status": "ready",
+  "note": "Made 10 Dec with scenes.py + compose_local.py (same music as every post since mila-maps). Frames checked every 0.5 s. No AI people. Post with ?v=<date> on both URLs. Posted 11 Dec first try with ?v=11dec.",
+  "status": "posted",
   "ready_for": "2026-12-11",
-  "media_id": null
+  "media_id": "17915065254303574",
+  "posted_at": "2026-12-11T15:48Z"
  }
 ]

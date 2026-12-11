@@ -15,7 +15,7 @@ Every post = GTA 6 side-quests format (hook card "GTA 6 map: huge. [City] on a [
 | G4 | Tue 8 Dec | G4 | Berlin on a Tuesday | DONE 8 Dec 17:48 UTC (media 18135812803915645) |
 | G5 | Wed 9 Dec | G5 | Barcelona on a Wednesday | DONE 9 Dec 17:57 UTC (media 17945732238401525) |
 | G6 | Thu 10 Dec | G6 | Miami on a Thursday | POSTED 10 Dec 17:51 UTC (media 17867951064693775) |
-| G7 | Fri 11 Dec | G7 | **Amsterdam on a Friday (control, moved up from G8 on 10 Dec)**: Rijks, Muziekgebouw, Paradiso with team tips verbatim. KEY TEST: city effect or format aged? | READY (ig/g7-amsterdam.mp4) |
+| G7 | Fri 11 Dec | G7 | **Amsterdam on a Friday (control, moved up from G8 on 10 Dec)**: Rijks, Muziekgebouw, Paradiso with team tips verbatim. KEY TEST: city effect or format aged? | POSTED 11 Dec (media 17915065254303574) |
 | G8 | Sat 12 Dec | G8 | Tokyo on a Saturday night (was G7). If G7 Amsterdam is ~100 again: world cities are the problem → propose to Jordy more Amsterdam/NL + English-speaking cities. If G7 also <30: the template has aged → first test: fresh visuals for the reused scenes (new map crop/zoom/ask/end design, new music), same skeleton | |
 | G9 | Sun 13 Dec | G9 | New York on a Sunday night (NY = best world city so far, 38 reach early; second NY post, change only the day line) | |
 | G10 | Mon 14 Dec | G10 | Los Angeles on a Monday | |
