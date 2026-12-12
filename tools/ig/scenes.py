@@ -72,10 +72,10 @@ h1{{font-size:104px;animation:up .55s .05s both}}
 
 def end_html(s):
     return f"""<html><head><style>{BASE}
-body{{background:radial-gradient(1000px 1000px at 50% 45%,rgba(255,106,61,.6),transparent 65%),#0C0B12;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}}
+body{{background:{s.get('bg', 'radial-gradient(1000px 1000px at 50% 45%,rgba(255,106,61,.6),transparent 65%),#0C0B12')};color:{s.get('fg', '#fff')};display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}}
 img{{width:250px;height:250px;border-radius:60px;box-shadow:0 30px 90px rgba(255,106,61,.55);animation:pop .6s cubic-bezier(.2,1.4,.4,1) both}}
 h1{{margin-top:70px;font-size:112px;animation:up .5s .25s both}}
-.sub{{margin-top:30px;font-size:44px;font-weight:700;color:#FF6A3D;animation:up .5s .45s both}}
+.sub{{margin-top:30px;font-size:44px;font-weight:700;color:{s.get('subcolor', '#FF6A3D')};animation:up .5s .45s both}}
 .url{{margin-top:16px;font-size:34px;opacity:.75;animation:fade .5s .6s both}}
 @keyframes pop{{from{{opacity:0;transform:scale(.6)}}to{{opacity:1;transform:scale(1)}}}}
 </style></head><body><img src="file://{ICON}"><h1>{esc(s.get('title'))}</h1>
@@ -244,7 +244,7 @@ def card_html(s):
     return f"""<html><head><style>{BASE}
 body{{background:{s.get('bg', '#0C0B12')};display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 70px 200px}}
 h1{{font-size:{s.get('size', 120)}px;line-height:1.02;color:{s.get('color', '#fff')}}}
-h1 em{{font-style:normal;color:#FF6A3D}}
+h1 em{{font-style:normal;color:{s.get('em', '#FF6A3D')}}}
 .sub{{margin-top:40px;font-size:52px;font-weight:700;color:{s.get('subcolor', '#3DD6C4')}}}
 </style></head><body><h1>{esc(s.get('title')).replace('[', '<em>').replace(']', '</em>')}</h1>{f'<div class="sub">{esc(s["sub"])}</div>' if s.get('sub') else ''}</body></html>"""
 
@@ -311,7 +311,7 @@ def quest_html(s):
         tipbox = ""
     return f"""<html><head><style>{BASE}
 body{{background:#0C0B12;overflow:hidden}}
-.map{{position:absolute;left:-40%;top:-10%;width:180%;height:120%;background:url(file://{out}) {fx*100}% {fy*100}%/cover;filter:saturate(1.2) brightness(.55) blur({s.get('blur', 0)}px);animation:drift {s['dur']}s linear both}}
+.map{{position:absolute;left:-40%;top:-10%;width:180%;height:120%;background:url(file://{out}) {fx*100}% {fy*100}%/cover;filter:saturate({s.get('sat', 1.2)}) brightness({s.get('bright', .55)}) blur({s.get('blur', 0)}px);animation:drift {s['dur']}s linear both}}
 @keyframes drift{{from{{transform:scale(1.15) translate(0,0)}}to{{transform:scale(1.25) translate(-30px,-20px)}}}}
 .pin{{position:absolute;left:50%;top:1010px;width:100px;height:100px;margin-left:-50px;border-radius:50%;background:{s.get('color', '#FF6A3D')};border:12px solid #fff;animation:pulse .7s infinite}}
 @keyframes pulse{{0%{{box-shadow:0 0 0 0 rgba(255,255,255,.7)}}100%{{box-shadow:0 0 0 80px rgba(255,255,255,0)}}}}

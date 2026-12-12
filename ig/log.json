@@ -673,7 +673,7 @@
   }
  },
  {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "plan": "G8",
   "city": "Tokyo",
   "stad": "Tokyo",
@@ -681,14 +681,15 @@
   "format": "reel",
   "title": "GTA 6 map: huge. Tokyo on a Saturday night:",
   "caption": "GTA 6 map: huge. Tokyo on a Saturday night: 3 side quests from the Lure map.\n\n1. INC Cocktails (cocktails)\n2. Blue Note Tokyo (bar)\n3. Womb (club)\n\nAll three are on the Lure map, and you see which of your friends are out (the ones who share it).\n\n1, 2 or 3? Comment the number.\n\nFree on iPhone · link in bio\n\n#tokyo #tokyonightlife #shibuya #gta6 #lureapp",
-  "file": "ig/g8-tokyo.mp4",
-  "cover": "ig/g8-tokyo.jpg",
+  "file": "ig/g8-tokyo-b.mp4",
+  "cover": "ig/g8-tokyo-b.jpg",
   "credits": 0,
-  "experiment": "Rule 0 G8: identical template to G1-G7; only change = city Tokyo + day line. CONDITIONAL: post only if G7 Amsterdam has >=30 reach at the 12 Dec run; if G7 <30, do NOT post this file (set shelved) and rebuild G8 Tokyo with fresh visuals + new music on the same skeleton (one variable vs G1-G6).",
+  "experiment": "E16 (rule 0 G8, fresh visuals): same skeleton, same city/day/hook text/spots/caption as planned; changed ONLY the reused visuals + audio vs G1-G7: new quest map crops/pin colours, zoom scene -> still phone screen (phonestill), ask card on orange, light end card, new original synthesized beat (133 BPM, hits on the cuts) instead of the track used since 28 Nov, no blips. Tests the near-duplicate/originality hypothesis (G7 Amsterdam 50 % skip but reach 9).",
   "spots": "INC Cocktails (cocktails), Blue Note Tokyo (bar), Womb (club, hood 円山町): public.venues city='Tokyo', hidden=false, no tips in DB (checked 11 Dec). No opening-hours claim.",
-  "note": "Made 11 Dec with scenes.py + compose_local.py (same music/template as G6). Frames checked every 0.5 s. No AI people. Post only after the Pages deploy is finished, with ?v=<date> on both URLs.",
+  "note": "Rebuilt 12 Dec with scenes.py (new bg/em/fg/bright/sat options) + compose_local.py + own numpy beat (tools: scratch music.py, 0 credits). Frames checked every 0.5 s. No AI people.",
   "status": "ready",
   "ready_for": "2026-12-12",
-  "media_id": null
+  "media_id": null,
+  "shelved_file": "ig/g8-tokyo.mp4 (built 11 Dec on the reused template; not posted because G7 Amsterdam had reach 9 < 30 at the 12 Dec run)"
  }
 ]
