@@ -687,9 +687,10 @@
   "experiment": "E16 (rule 0 G8, fresh visuals): same skeleton, same city/day/hook text/spots/caption as planned; changed ONLY the reused visuals + audio vs G1-G7: new quest map crops/pin colours, zoom scene -> still phone screen (phonestill), ask card on orange, light end card, new original synthesized beat (133 BPM, hits on the cuts) instead of the track used since 28 Nov, no blips. Tests the near-duplicate/originality hypothesis (G7 Amsterdam 50 % skip but reach 9).",
   "spots": "INC Cocktails (cocktails), Blue Note Tokyo (bar), Womb (club, hood 円山町): public.venues city='Tokyo', hidden=false, no tips in DB (checked 11 Dec). No opening-hours claim.",
   "note": "Rebuilt 12 Dec with scenes.py (new bg/em/fg/bright/sat options) + compose_local.py + own numpy beat (tools: scratch music.py, 0 credits). Frames checked every 0.5 s. No AI people.",
-  "status": "ready",
+  "status": "posted",
   "ready_for": "2026-12-12",
-  "media_id": null,
-  "shelved_file": "ig/g8-tokyo.mp4 (built 11 Dec on the reused template; not posted because G7 Amsterdam had reach 9 < 30 at the 12 Dec run)"
+  "media_id": "18132099400913572",
+  "shelved_file": "ig/g8-tokyo.mp4 (built 11 Dec on the reused template; not posted because G7 Amsterdam had reach 9 < 30 at the 12 Dec run)",
+  "posted_at": "2026-12-12T11:58Z"
  }
 ]
