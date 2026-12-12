@@ -1,0 +1,6 @@
+{"out": "ig/g9-nyc",
+ "segments": [
+  {"src": "ig/jobs/g9-nyc/hook.mp4", "dur": 2.0}, {"src": "ig/jobs/g9-nyc/q1.mp4", "dur": 1.8}, {"src": "ig/jobs/g9-nyc/q2.mp4", "dur": 1.8}, {"src": "ig/jobs/g9-nyc/q3.mp4", "dur": 1.8},
+  {"src": "ig/jobs/g9-nyc/zoom.mp4", "dur": 2.2}, {"src": "ig/jobs/g9-nyc/ask.mp4", "dur": 2.6}, {"src": "ig/jobs/g9-nyc/end.mp4", "dur": 1.9}],
+ "music": "ig/jobs/g8-tokyo-b/music.mp3", "music_vol": [[0, 0.85]],
+ "blip_at": [], "cover_at": 2.9}
