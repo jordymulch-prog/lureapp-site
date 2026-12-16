@@ -20,7 +20,7 @@ Every post = GTA 6 side-quests format (hook card "GTA 6 map: huge. [City] on a [
 | G9 | Sun 13 Dec | G9 | **'GTA 6: Game of the Year.' New York on a Sunday night** (E17: new GTA 6 line after the GOTY win of 10 Dec; visuals + beat = G8 B). Experimental Cocktail Club, The Bitter End, Webster Hall | POSTED 13 Dec ~12:50 UTC (media 17918387331287106) |
 | G10 | Wed 16 Dec | G10 | Los Angeles on a Wednesday (fresh visuals + own beat2; 14-15 Dec were missed): Bottega Louie, Zebulon L.A., Echoplex | POSTED 16 Dec 17:55 UTC (media 18005237985044979) |
 | G11 | Thu 17 Dec | G11 | Madrid on a Thursday: LobByto Cocktail Bar, Bodega de la Ardosa, La Riviera. READY (ig/g11-madrid.mp4). Hook says Thursday: re-render the day if it goes out later | READY |
-| G12 | Fri 18 Dec | G12 | Lisbon on a Friday night (fresh visuals, rule 14) | |
+| G12 | Fri 18 Dec | G12 | Lisbon on a Friday night (fresh visuals, rule 14): Onda Cocktail Room (cocktails), Mestre da Cerveja (bar), Vortex (livemusic), DB 16 Dec, no tips | |
 | G13 | Sat 19 Dec | G13 | Berlin on a Saturday night (other spots than G4) | |
 | G14 | Sun 20 Dec | G14 | Rome on a Sunday | |
 | G15+ | 21-27 Dec | G15.. | Milan, Prague, Copenhagen, Rotterdam, Toronto, Sydney, Dubai (check city + spots in the DB first) | |

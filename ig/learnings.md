@@ -9,7 +9,7 @@ Updated by every Instagram run, following `tools/ig/skills/learning/SKILL.md`. R
 | Skip rate first 3 s | 83.8 % | 83 %, 92 %, 93 %, 86 %, 67 %, 75 %, 63 %, 90.5 %, 100 %, 100 %, 83 %, 78.6 %, 84.6 %, 81.3 %, 92.9 %, 100 %, 100 %, 61.5 %, 60.7 %, 80 % | 2026-12-16 |
 | Avg watch time | 2.15 s | 4.5, 1.9, 1.8, 2.2, 3.1, 6.4, 3.5, 1.6, 1.4, 1.1, 3.7, 3.0, 1.8, 2.1, 1.6, 0.9, 6.2, 3.0, 3.4, 2.0 s | 2026-12-16 |
 | Reach per GTA 6 side-quests Reel | Amsterdam 98 / world cities 15 (8 judged) | Amsterdam: mila-maps 107, side-quests-2 98, G7 13; world: London 14, New York 38 + 10, Paris 16, Berlin 28, Barcelona 2, Miami 2, Tokyo 28 | 2026-12-16 |
-| Comments per reach | 0 | 0 comments on every post ever (~690 reach in total; G10 not measured yet) | 2026-12-16 |
+| Comments per reach | 0 | 0 comments on every post ever (~525 reach in total over the 20 judged Reels; G10 not measured yet) | 2026-12-16 |
 | Shares per post | 0 | 1 share in total (hq-interview) | 2026-12-02 |
 | Follows from posts | 0 | followers still 2 (16 Dec) | 2026-12-16 |
 | New Lure accounts | 0 in the last 72 h | 12 non-test accounts in total; latest 13 Dec 06:15 UTC | 2026-12-16 |
@@ -84,7 +84,7 @@ Update 26 Nov: no new Reel judged yet (ask-hq-2 went live 26 Nov, judge 28 Nov).
 
 City ranking so far (world, judged): Berlin 28 = Tokyo 28 > New York 24 (38 and 10) > Paris 16 > London 14 > Barcelona 2 = Miami 2. Amsterdam: 107 / 98 in late Nov, 13 on 11 Dec: the decay is account/template-wide, not a city effect. With 1-2 posts per city and <40 reach this ranking is mostly noise (New York went 38 → 10), so keep rotating; no city has earned extra slots yet.
 
-Per GTA 6 line: "GTA 6 map: huge. [City] on a [day]:" = 9 judged posts, reach 2-107 (median 16), skip 60.7-100 %. "GTA 6: Game of the Year. [City] on a [day]:" = 1 post, reach 10, skip 80 % → dropped. "GTA 6 has side quests. So does [City] tonight:" not tested yet.
+Per GTA 6 line: "GTA 6 map: huge. [City] on a [day]:" = 10 judged posts, reach 2-107 (median 22), skip 60.7-100 %. "GTA 6: Game of the Year. [City] on a [day]:" = 1 post, reach 10, skip 80 % → dropped. "GTA 6 has side quests. So does [City] tonight:" not tested yet.
 
 ## Open experiments (one variable per post)
 | id | Hypothesis | Change | Metric | Target | Post(s) | Status |
