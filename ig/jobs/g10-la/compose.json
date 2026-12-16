@@ -1,0 +1,42 @@
+{
+ "out": "ig/g10-la",
+ "segments": [
+  {
+   "src": "ig/jobs/g10-la/hook.mp4",
+   "dur": 1.8667
+  },
+  {
+   "src": "ig/jobs/g10-la/q1.mp4",
+   "dur": 1.8667
+  },
+  {
+   "src": "ig/jobs/g10-la/q2.mp4",
+   "dur": 1.8667
+  },
+  {
+   "src": "ig/jobs/g10-la/q3.mp4",
+   "dur": 1.8667
+  },
+  {
+   "src": "ig/jobs/g10-la/zoom.mp4",
+   "dur": 2.3333
+  },
+  {
+   "src": "ig/jobs/g10-la/ask.mp4",
+   "dur": 2.8
+  },
+  {
+   "src": "ig/jobs/g10-la/end.mp4",
+   "dur": 1.8667
+  }
+ ],
+ "music": "ig/jobs/g10-la/music.mp3",
+ "music_vol": [
+  [
+   0,
+   0.85
+  ]
+ ],
+ "blip_at": [],
+ "cover_at": 0.8
+}

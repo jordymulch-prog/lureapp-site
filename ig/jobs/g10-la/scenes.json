@@ -1,0 +1,114 @@
+{
+ "dir": "ig/jobs/g10-la",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "card",
+   "dur": 2.0,
+   "title": "GTA 6 map: huge.\n\n[Los Angeles] on a\nWednesday:",
+   "size": 108
+  },
+  {
+   "id": "q1",
+   "type": "quest",
+   "dur": 2.0,
+   "n": "1",
+   "name": "Bottega Louie",
+   "cat": "Dinner",
+   "where": "Los Angeles",
+   "size": 72,
+   "fx": 0.45,
+   "fy": 0.3,
+   "crop": [
+    0.05,
+    0.4,
+    0.95,
+    0.62
+   ],
+   "bright": 0.55,
+   "sat": 1.5,
+   "color": "#FFC83D",
+   "blur": 9,
+   "catcolor": "#fff"
+  },
+  {
+   "id": "q2",
+   "type": "quest",
+   "dur": 2.0,
+   "n": "2",
+   "name": "Zebulon L.A.",
+   "cat": "Bar",
+   "where": "Los Angeles",
+   "size": 72,
+   "fx": 0.1,
+   "fy": 0.5,
+   "crop": [
+    0.3,
+    0.44,
+    1,
+    0.66
+   ],
+   "bright": 0.55,
+   "sat": 1.5,
+   "color": "#FF5C8A",
+   "blur": 9,
+   "catcolor": "#fff"
+  },
+  {
+   "id": "q3",
+   "type": "quest",
+   "dur": 2.0,
+   "n": "3",
+   "name": "Echoplex",
+   "cat": "Live music",
+   "where": "Los Angeles",
+   "size": 72,
+   "fx": 0.6,
+   "fy": 0.5,
+   "crop": [
+    0.08,
+    0.5,
+    0.78,
+    0.72
+   ],
+   "bright": 0.55,
+   "sat": 1.5,
+   "color": "#4DA3FF",
+   "blur": 9,
+   "catcolor": "#fff"
+  },
+  {
+   "id": "zoom",
+   "type": "phonestill",
+   "dur": 2.5,
+   "shot": "appstore/s-1-map.png",
+   "title": "All on the [Lure map].",
+   "sub": "Plus which friends are out. Live.",
+   "size": 92,
+   "bg": "#3DD6C4",
+   "fg": "#0C0B12",
+   "em": "#fff"
+  },
+  {
+   "id": "ask",
+   "type": "card",
+   "dur": 3.0,
+   "title": "1, 2 or 3?\nPick one.",
+   "sub": "Comment the number 👇",
+   "size": 128,
+   "bg": "#9B7BFF",
+   "color": "#0C0B12",
+   "subcolor": "#0C0B12"
+  },
+  {
+   "id": "end",
+   "type": "end",
+   "dur": 2.0,
+   "title": "Plan. Post. Meet.",
+   "sub": "Free on iPhone",
+   "bg": "#FF6A3D",
+   "fg": "#0C0B12",
+   "subcolor": "#fff"
+  }
+ ]
+}

@@ -282,9 +282,9 @@ def phonestill_html(s):
     """The real app screenshot, no entrance animation (for hard-cut meme edits), slow zoom only."""
     img = crop_phone(s["shot"])
     return f"""<html><head><style>{BASE}
-body{{background:#0C0B12}}
+body{{background:{s.get('bg', '#0C0B12')};color:{s.get('fg', '#fff')}}}
 .top{{position:absolute;top:120px;left:50px;right:50px;text-align:center}}
-h1{{font-size:{s.get('size', 88)}px}} h1 em{{font-style:normal;color:#FF6A3D}}
+h1{{font-size:{s.get('size', 88)}px}} h1 em{{font-style:normal;color:{s.get('em', '#FF6A3D')}}}
 .sub{{margin-top:18px;font-size:42px;font-weight:600;opacity:.9}}
 .ph{{position:absolute;left:50%;top:{s.get('phone_top', 470)}px;width:820px;transform:translateX(-50%)}}
 .ph img{{width:100%;display:block;border-radius:112px 112px 0 0;animation:zoom {s['dur']}s linear both;transform-origin:50% 30%}}
@@ -300,7 +300,8 @@ def quest_html(s):
     im = Image.open(crop_phone(s.get("shot", "appstore/lure-appstore-1-map.png")))
     w, h = im.size
     out = os.path.join(tempfile.gettempdir(), "questmap.png")
-    im.crop((0, int(h * 0.30), w, int(h * 0.75))).save(out)
+    cx0, cy0, cx1, cy1 = s.get("crop", [0, 0.30, 1, 0.75])  # optional other crop of the map (fractions), for fresh visuals
+    im.crop((int(w * cx0), int(h * cy0), int(w * cx1), int(h * cy1))).save(out)
     fx, fy = s.get("fx", 0.5), s.get("fy", 0.5)
     # Team tip only when the database has one (verbatim); otherwise only the place as in the DB (hood/city), never invented.
     if s.get("tip"):
@@ -319,7 +320,7 @@ body{{background:#0C0B12;overflow:hidden}}
 .ch{{position:absolute;top:330px;left:56px;right:56px;display:flex;align-items:center;gap:30px}}
 .badge{{width:200px;height:200px;border-radius:46px;display:flex;align-items:center;justify-content:center;font-size:160px;font-weight:700;color:#0C0B12;flex:none;background:{s.get('color', '#FF6A3D')};border:7px solid #fff;box-shadow:0 14px 40px rgba(0,0,0,.5)}}
 .ch b{{display:block;font-size:{s.get('size', 84)}px;line-height:1.0;-webkit-text-stroke:3px #000;paint-order:stroke fill;text-shadow:0 6px 0 rgba(0,0,0,.5)}}
-.ch span{{display:block;margin-top:12px;font-size:40px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#3DD6C4;text-shadow:0 3px 12px #000}}
+.ch span{{display:block;margin-top:12px;font-size:40px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:{s.get('catcolor', '#3DD6C4')};text-shadow:0 3px 12px #000,0 0 22px #000}}
 .tip{{position:absolute;top:1180px;left:70px;right:70px;text-align:center;background:#fff;color:#0C0B12;border-radius:34px;padding:30px 36px;font-weight:700;font-size:54px;line-height:1.12;box-shadow:0 18px 50px rgba(0,0,0,.45)}}
 .tip small{{display:block;font-size:30px;letter-spacing:4px;color:#FF6A3D;margin-bottom:8px}}
 </style></head><body><div class="map"></div><div class="pin"></div>
