@@ -1,0 +1,114 @@
+{
+ "dir": "ig/jobs/g11-madrid",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "card",
+   "dur": 2.0,
+   "title": "GTA 6 map: huge.\n\n[Madrid] on a\nThursday:",
+   "size": 112
+  },
+  {
+   "id": "q1",
+   "type": "quest",
+   "dur": 2.0,
+   "n": "1",
+   "name": "LobByto Cocktail Bar",
+   "cat": "Cocktails",
+   "catcolor": "#fff",
+   "where": "Madrid",
+   "size": 60,
+   "fx": 0.9,
+   "fy": 0.2,
+   "crop": [
+    0,
+    0.42,
+    0.8,
+    0.7
+   ],
+   "bright": 0.5,
+   "sat": 1.8,
+   "color": "#FF4D4D",
+   "blur": 8
+  },
+  {
+   "id": "q2",
+   "type": "quest",
+   "dur": 2.0,
+   "n": "2",
+   "name": "Bodega de la Ardosa",
+   "cat": "Bar",
+   "catcolor": "#fff",
+   "where": "Madrid",
+   "size": 60,
+   "fx": 0.3,
+   "fy": 0.8,
+   "crop": [
+    0.2,
+    0.36,
+    1,
+    0.6
+   ],
+   "bright": 0.5,
+   "sat": 1.8,
+   "color": "#7CE35B",
+   "blur": 8
+  },
+  {
+   "id": "q3",
+   "type": "quest",
+   "dur": 2.0,
+   "n": "3",
+   "name": "La Riviera",
+   "cat": "Club",
+   "catcolor": "#fff",
+   "where": "Madrid",
+   "size": 72,
+   "fx": 0.5,
+   "fy": 0.1,
+   "crop": [
+    0.0,
+    0.52,
+    0.9,
+    0.75
+   ],
+   "bright": 0.5,
+   "sat": 1.8,
+   "color": "#FFD84D",
+   "blur": 8
+  },
+  {
+   "id": "zoom",
+   "type": "phonestill",
+   "dur": 2.5,
+   "shot": "appstore/m-1-map.png",
+   "title": "All on the [Lure map].",
+   "sub": "Plus which friends are out. Live.",
+   "size": 92,
+   "bg": "#FFD84D",
+   "fg": "#0C0B12",
+   "em": "#D9431A"
+  },
+  {
+   "id": "ask",
+   "type": "card",
+   "dur": 3.0,
+   "title": "1, 2 or 3?\nPick one.",
+   "sub": "Comment the number 👇",
+   "size": 128,
+   "bg": "#3DD6C4",
+   "color": "#0C0B12",
+   "subcolor": "#0C0B12"
+  },
+  {
+   "id": "end",
+   "type": "end",
+   "dur": 2.0,
+   "title": "Plan. Post. Meet.",
+   "sub": "Free on iPhone",
+   "bg": "#2A1F5C",
+   "fg": "#fff",
+   "subcolor": "#FFD84D"
+  }
+ ]
+}

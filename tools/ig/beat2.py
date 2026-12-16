@@ -1,4 +1,4 @@
-# Usage: python3 tools/ig/beat2.py <out.mp3>  (own 0-credit beat, no third-party audio)
+# Usage: python3 tools/ig/beat2.py <out.mp3> [semitones] [order of the 4 chords, e.g. 2310]  (own 0-credit beat, no third-party audio)
 # Second original 0-credit beat (G10 Los Angeles): 128.6 BPM = 14 frames per beat at 30 fps, D minor, offbeat bass + plucked arp,
 # cuts exactly on the beat: hook 4, quests 3x4, phone 5, ask 6, end 4 beats (14.47 s).
 import numpy as np, subprocess, sys
@@ -6,6 +6,7 @@ SR=44100; DUR=15.0; N=int(SR*DUR); out=np.zeros((N,2))
 beat=14/30; t0=0.0
 cuts=[b*14/30 for b in (0,4,8,12,16,21,27)]
 rng=np.random.default_rng(21)
+ST=2**((int(sys.argv[2]) if len(sys.argv)>2 else 0)/12); ORD=sys.argv[3] if len(sys.argv)>3 else '0123'
 def add(sig,at,pan=0.0,g=1.0):
     i=int(at*SR); n=min(len(sig),N-i)
     if n<=0: return
@@ -40,8 +41,10 @@ def riser(l):
     n=int(l*SR); x=rng.standard_normal(n); t=np.arange(n)/SR
     return x*(t/l)**2*0.15
 A=55.0; notes={'D':36.71*2,'Bb':58.27,'F':43.65*2,'C':65.41}
-prog=['D','Bb','F','C','D','Bb','F','C']
+prog=[['D','Bb','F','C'][int(k)] for k in ORD]*2
+notes={k:v*ST for k,v in notes.items()}
 chords={'D':[293.7,349.2,440],'Bb':[233.1,293.7,349.2],'F':[261.6,349.2,440],'C':[261.6,329.6,392]}
+chords={k:[f*ST for f in v] for k,v in chords.items()}
 nb=int(DUR/beat)+1
 for b in range(nb):
     at=t0+b*beat

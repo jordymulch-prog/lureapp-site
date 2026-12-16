@@ -394,8 +394,8 @@
     "media_id": "18224702242357490",
     "posted_at": "2026-12-03T17:53Z",
     "stats": {
-      "checked": "2026-12-13",
-      "age_h": 235,
+      "checked": "2026-12-16",
+      "age_h": 312,
       "reach": 3,
       "views": 3,
       "skip_rate": 1,
@@ -424,8 +424,8 @@
     "media_id": "17976157635193010",
     "posted_at": "2026-12-04T15:48Z",
     "stats": {
-      "checked": "2026-12-13",
-      "age_h": 213,
+      "checked": "2026-12-16",
+      "age_h": 290,
       "reach": 6,
       "views": 8,
       "skip_rate": 0.833,
@@ -471,8 +471,8 @@
     "media_id": "18133050874831468",
     "posted_at": "2026-12-05T11:53Z",
     "stats": {
-      "checked": "2026-12-13",
-      "age_h": 193,
+      "checked": "2026-12-16",
+      "age_h": 270,
       "reach": 14,
       "views": 17,
       "skip_rate": 0.786,
@@ -502,8 +502,8 @@
     "media_id": "18087547004651233",
     "posted_at": "2026-12-06T11:50Z",
     "stats": {
-      "checked": "2026-12-13",
-      "age_h": 169,
+      "checked": "2026-12-16",
+      "age_h": 246,
       "reach": 38,
       "views": 42,
       "skip_rate": 0.846,
@@ -534,8 +534,8 @@
     "posted_at": "2026-12-07T17:49Z",
     "stad": "Paris",
     "stats": {
-      "checked": "2026-12-13",
-      "age_h": 139,
+      "checked": "2026-12-16",
+      "age_h": 216,
       "reach": 16,
       "views": 20,
       "skip_rate": 0.813,
@@ -566,8 +566,8 @@
     "media_id": "18135812803915645",
     "posted_at": "2026-12-08T17:48Z",
     "stats": {
-      "checked": "2026-12-13",
-      "age_h": 115,
+      "checked": "2026-12-16",
+      "age_h": 192,
       "reach": 28,
       "views": 29,
       "skip_rate": 0.929,
@@ -598,8 +598,8 @@
     "media_id": "17945732238401525",
     "posted_at": "2026-12-09T17:57Z",
     "stats": {
-      "checked": "2026-12-13",
-      "age_h": 91,
+      "checked": "2026-12-16",
+      "age_h": 168,
       "reach": 2,
       "views": 3,
       "skip_rate": 1,
@@ -630,8 +630,8 @@
     "media_id": "17867951064693775",
     "posted_at": "2026-12-10T17:51Z",
     "stats": {
-      "checked": "2026-12-13",
-      "age_h": 67,
+      "checked": "2026-12-16",
+      "age_h": 144,
       "reach": 2,
       "views": 5,
       "skip_rate": 1,
@@ -662,8 +662,8 @@
     "media_id": "17915065254303574",
     "posted_at": "2026-12-11T15:48Z",
     "stats": {
-      "checked": "2026-12-13",
-      "age_h": 45,
+      "checked": "2026-12-16",
+      "age_h": 122,
       "reach": 13,
       "views": 13,
       "skip_rate": 0.615,
@@ -671,7 +671,7 @@
       "comments": 0,
       "shares": 0,
       "saves": 0,
-      "judged": false
+      "judged": true
     }
   },
   {
@@ -695,16 +695,16 @@
     "shelved_file": "ig/g8-tokyo.mp4 (built 11 Dec on the reused template; not posted because G7 Amsterdam had reach 9 < 30 at the 12 Dec run)",
     "posted_at": "2026-12-12T11:53Z",
     "stats": {
-      "checked": "2026-12-13",
-      "age_h": 25,
-      "reach": 27,
-      "views": 28,
-      "skip_rate": 0.593,
-      "avg_watch_s": 3.5,
+      "checked": "2026-12-16",
+      "age_h": 102,
+      "reach": 28,
+      "views": 29,
+      "skip_rate": 0.607,
+      "avg_watch_s": 3.4,
       "comments": 0,
       "shares": 0,
       "saves": 0,
-      "judged": false
+      "judged": true
     }
   },
   {
@@ -725,7 +725,19 @@
     "status": "posted",
     "ready_for": "2026-12-13",
     "media_id": "17918387331287106",
-    "posted_at": "2026-12-13T~12:50Z"
+    "posted_at": "2026-12-13T11:48Z",
+    "stats": {
+      "checked": "2026-12-16",
+      "age_h": 78,
+      "reach": 10,
+      "views": 10,
+      "skip_rate": 0.8,
+      "avg_watch_s": 2.0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "judged": true
+    }
   },
   {
     "date": "2026-12-16",
@@ -745,5 +757,23 @@
     "status": "posted",
     "media_id": "18005237985044979",
     "posted_at": "2026-12-16T17:55Z"
+  },
+  {
+    "date": "2026-12-17",
+    "plan": "G11",
+    "city": "Madrid",
+    "stad": "Madrid",
+    "pillar": "GTA 6 side quests, world cities (rule 0)",
+    "format": "reel",
+    "title": "GTA 6 map: huge. Madrid on a Thursday:",
+    "caption": "GTA 6 map: huge. Madrid on a Thursday: 3 side quests from the Lure map.\n\n1. LobByto Cocktail Bar (cocktails)\n2. Bodega de la Ardosa (bar)\n3. La Riviera (club)\n\nAll three are on the Lure map, and you see which of your friends are out (the ones who share it).\n\n1, 2 or 3? Comment the number.\n\nFree on iPhone · link in bio\n\n#madrid #madridnightlife #erasmusmadrid #gta6 #lureapp",
+    "file": "ig/g11-madrid.mp4",
+    "cover": "ig/g11-madrid.jpg",
+    "credits": 0,
+    "experiment": "E16 confirmation, third fresh look: other map crops, red/green/yellow pins, yellow phone scene, teal ask card, violet end card, beat2.py transposed -3 with another chord order. Same skeleton and hook line as G8/G10.",
+    "spots": "LobByto Cocktail Bar (cocktails), Bodega de la Ardosa (bar), La Riviera (club): public.venues city='Madrid', hidden=false, no tip/hood in DB (checked 16 Dec).",
+    "note": "Made 16 Dec. Frames checked every 0.5 s. No AI people. The hook says THURSDAY: if 17 Dec is missed, re-render the hook scene (and caption) with the right day before posting. Post with ?v=<date>.",
+    "status": "ready",
+    "ready_for": "2026-12-17"
   }
 ]
