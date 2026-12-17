@@ -1,0 +1,277 @@
+{
+ "dir": "ig/jobs/g12-lisbon",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "card",
+   "dur": 2.0,
+   "title": "GTA 6 map: huge.\n\n[Lisbon] on a\nFriday night:",
+   "size": 112
+  },
+  {
+   "id": "q1",
+   "type": "quest",
+   "dur": 2.0,
+   "n": "1",
+   "name": "Onda Cocktail Room",
+   "cat": "Cocktails",
+   "catcolor": "#fff",
+   "where": "Lisbon",
+   "size": 68,
+   "color": "#FF8A3D",
+   "spots": [
+    [
+     "A Brasileira",
+     "coffee",
+     38.7106819,
+     -9.1420119
+    ],
+    [
+     "Botequim",
+     "bar",
+     38.7159874,
+     -9.1304976
+    ],
+    [
+     "Clube de Fado",
+     "dinner",
+     38.7096388,
+     -9.1311988
+    ],
+    [
+     "Hot Club Portugal",
+     "club",
+     38.7181486,
+     -9.1456468
+    ],
+    [
+     "Manah",
+     "dinner",
+     38.7080572,
+     -9.1468515
+    ],
+    [
+     "Martinho da Arcada",
+     "coffee",
+     38.7086891,
+     -9.1358477
+    ],
+    [
+     "Mestre da Cerveja | Craft Beer Bar",
+     "bar",
+     38.7197848,
+     -9.1655687
+    ],
+    [
+     "Onda Cocktail Room",
+     "cocktails",
+     38.720244,
+     -9.1326552
+    ],
+    [
+     "Pastelaria Bénard",
+     "coffee",
+     38.7107186,
+     -9.1418086
+    ],
+    [
+     "Vortex",
+     "livemusic",
+     38.737961,
+     -9.1254237
+    ]
+   ],
+   "km": 2.4,
+   "mapbg": "#142436",
+   "grid": "#24405C"
+  },
+  {
+   "id": "q2",
+   "type": "quest",
+   "dur": 2.0,
+   "n": "2",
+   "name": "Botequim",
+   "cat": "Bar",
+   "catcolor": "#fff",
+   "where": "Lisbon",
+   "size": 92,
+   "color": "#4FD8FF",
+   "spots": [
+    [
+     "A Brasileira",
+     "coffee",
+     38.7106819,
+     -9.1420119
+    ],
+    [
+     "Botequim",
+     "bar",
+     38.7159874,
+     -9.1304976
+    ],
+    [
+     "Clube de Fado",
+     "dinner",
+     38.7096388,
+     -9.1311988
+    ],
+    [
+     "Hot Club Portugal",
+     "club",
+     38.7181486,
+     -9.1456468
+    ],
+    [
+     "Manah",
+     "dinner",
+     38.7080572,
+     -9.1468515
+    ],
+    [
+     "Martinho da Arcada",
+     "coffee",
+     38.7086891,
+     -9.1358477
+    ],
+    [
+     "Mestre da Cerveja | Craft Beer Bar",
+     "bar",
+     38.7197848,
+     -9.1655687
+    ],
+    [
+     "Onda Cocktail Room",
+     "cocktails",
+     38.720244,
+     -9.1326552
+    ],
+    [
+     "Pastelaria Bénard",
+     "coffee",
+     38.7107186,
+     -9.1418086
+    ],
+    [
+     "Vortex",
+     "livemusic",
+     38.737961,
+     -9.1254237
+    ]
+   ],
+   "km": 2.0,
+   "mapbg": "#1F1A3D",
+   "grid": "#3A3270"
+  },
+  {
+   "id": "q3",
+   "type": "quest",
+   "dur": 2.0,
+   "n": "3",
+   "name": "Vortex",
+   "cat": "Live music",
+   "catcolor": "#fff",
+   "where": "Lisbon",
+   "size": 100,
+   "color": "#FF6FB5",
+   "spots": [
+    [
+     "A Brasileira",
+     "coffee",
+     38.7106819,
+     -9.1420119
+    ],
+    [
+     "Botequim",
+     "bar",
+     38.7159874,
+     -9.1304976
+    ],
+    [
+     "Clube de Fado",
+     "dinner",
+     38.7096388,
+     -9.1311988
+    ],
+    [
+     "Hot Club Portugal",
+     "club",
+     38.7181486,
+     -9.1456468
+    ],
+    [
+     "Manah",
+     "dinner",
+     38.7080572,
+     -9.1468515
+    ],
+    [
+     "Martinho da Arcada",
+     "coffee",
+     38.7086891,
+     -9.1358477
+    ],
+    [
+     "Mestre da Cerveja | Craft Beer Bar",
+     "bar",
+     38.7197848,
+     -9.1655687
+    ],
+    [
+     "Onda Cocktail Room",
+     "cocktails",
+     38.720244,
+     -9.1326552
+    ],
+    [
+     "Pastelaria Bénard",
+     "coffee",
+     38.7107186,
+     -9.1418086
+    ],
+    [
+     "Vortex",
+     "livemusic",
+     38.737961,
+     -9.1254237
+    ]
+   ],
+   "km": 4.6,
+   "mapbg": "#0F2E2A",
+   "grid": "#1E524A"
+  },
+  {
+   "id": "zoom",
+   "type": "phonestill",
+   "dur": 2.5,
+   "shot": "appstore/m-1-map.png",
+   "title": "All on the [Lure map].",
+   "sub": "Plus which friends are out. Live.",
+   "note": "App screen shown: Amsterdam",
+   "size": 92,
+   "bg": "#4FD8FF",
+   "fg": "#0C0B12",
+   "em": "#D9361A"
+  },
+  {
+   "id": "ask",
+   "type": "card",
+   "dur": 3.0,
+   "title": "1, 2 or 3?\nPick one.",
+   "sub": "Comment the number 👇",
+   "size": 128,
+   "bg": "#FF6FB5",
+   "color": "#0C0B12",
+   "subcolor": "#0C0B12"
+  },
+  {
+   "id": "end",
+   "type": "end",
+   "dur": 2.0,
+   "title": "Plan. Post. Meet.",
+   "sub": "Free on iPhone",
+   "bg": "#0F2E2A",
+   "fg": "#fff",
+   "subcolor": "#4FD8FF"
+  }
+ ]
+}

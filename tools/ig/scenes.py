@@ -290,7 +290,28 @@ h1{{font-size:{s.get('size', 88)}px}} h1 em{{font-style:normal;color:{s.get('em'
 .ph img{{width:100%;display:block;border-radius:112px 112px 0 0;animation:zoom {s['dur']}s linear both;transform-origin:50% 30%}}
 @keyframes zoom{{from{{transform:scale(1)}}to{{transform:scale(1.05)}}}}
 </style></head><body><div class="top"><h1>{esc(s.get('title')).replace('[', '<em>').replace(']', '</em>')}</h1>{f'<div class="sub">{esc(s["sub"])}</div>' if s.get('sub') else ''}</div>
-<div class="ph"><img src="file://{img}"></div></body></html>"""
+{f'<div style="position:absolute;top:388px;left:0;right:0;text-align:center;font-size:32px;font-weight:600;opacity:.75">{esc(s["note"])}</div>' if s.get('note') else ''}<div class="ph"><img src="file://{img}"></div></body></html>"""
+
+
+def spotmap_svg(s):
+    """True city map for quest cards outside Amsterdam (17 Dec 2026): the app screenshot only shows Amsterdam, so for other
+    cities we draw the REAL spots of that city from public.venues at their real lat/lng (no streets, nothing invented).
+    s["spots"]: [[name, cat, lat, lng], ...]; the spot whose name == s["name"] sits under the big pin; s["km"]: visible width in km."""
+    import math
+    col = {"coffee": "#F5A623", "dinner": "#12B393", "bar": "#8B6CFF", "cocktails": "#8B6CFF", "club": "#8B6CFF", "livemusic": "#FF5B5B", "culture": "#FF5B5B"}
+    me = next(x for x in s["spots"] if x[0] == s["name"])
+    ppk = 1080 / s.get("km", 2.6)
+    kx = 111.32 * math.cos(math.radians(me[2]))
+    g = []
+    step = ppk * 0.25  # 250 m grid
+    for i in range(-30, 31):
+        g.append(f'<path d="M{540+i*step:.1f} -400V2400M-600 {1060+i*step:.1f}H1700" stroke="{s.get("grid", "#24405C")}" stroke-width="{4 if i % 4 == 0 else 1.5}"/>')
+    for n, c, la, lo in s["spots"]:
+        if n == me[0]:
+            continue
+        x, y = 540 + (lo - me[3]) * kx * ppk, 1060 - (la - me[2]) * 110.57 * ppk
+        g.append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="38" fill="{col.get(c, "#8B6CFF")}" stroke="#fff" stroke-width="8"/>')
+    return f'<svg class="sm" viewBox="0 0 1080 1920" width="1080" height="1920" style="overflow:visible">{"".join(g)}</svg>'
 
 
 def quest_html(s):
@@ -323,7 +344,9 @@ body{{background:#0C0B12;overflow:hidden}}
 .ch span{{display:block;margin-top:12px;font-size:40px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:{s.get('catcolor', '#3DD6C4')};text-shadow:0 3px 12px #000,0 0 22px #000}}
 .tip{{position:absolute;top:1180px;left:70px;right:70px;text-align:center;background:#fff;color:#0C0B12;border-radius:34px;padding:30px 36px;font-weight:700;font-size:54px;line-height:1.12;box-shadow:0 18px 50px rgba(0,0,0,.45)}}
 .tip small{{display:block;font-size:30px;letter-spacing:4px;color:#FF6A3D;margin-bottom:8px}}
-</style></head><body><div class="map"></div><div class="pin"></div>
+.sm{{position:absolute;left:0;top:0;transform-origin:540px 1060px;animation:smz {s['dur']}s linear both}}
+@keyframes smz{{from{{transform:scale(1)}}to{{transform:scale(1.12)}}}}
+</style></head><body{f' style="background:{s.get("mapbg", "#142436")}"' if s.get('spots') else ''}>{spotmap_svg(s) if s.get('spots') else '<div class="map"></div>'}<div class="pin"></div>
 <div class="mis">{esc(s.get('mis') or ('SIDE QUEST ' + str(s.get('n')) + '/' + str(s.get('of', '3'))))}</div>
 <div class="ch"><div class="badge">{esc(s.get('n'))}</div><div><b>{esc(s.get('name'))}</b><span>{esc(s.get('cat'))}</span></div></div>
 {tipbox}</body></html>"""

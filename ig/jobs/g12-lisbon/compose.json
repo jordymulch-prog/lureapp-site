@@ -1,0 +1,42 @@
+{
+ "out": "ig/g12-lisbon",
+ "segments": [
+  {
+   "src": "ig/jobs/g12-lisbon/hook.mp4",
+   "dur": 1.8667
+  },
+  {
+   "src": "ig/jobs/g12-lisbon/q1.mp4",
+   "dur": 1.8667
+  },
+  {
+   "src": "ig/jobs/g12-lisbon/q2.mp4",
+   "dur": 1.8667
+  },
+  {
+   "src": "ig/jobs/g12-lisbon/q3.mp4",
+   "dur": 1.8667
+  },
+  {
+   "src": "ig/jobs/g12-lisbon/zoom.mp4",
+   "dur": 2.3333
+  },
+  {
+   "src": "ig/jobs/g12-lisbon/ask.mp4",
+   "dur": 2.8
+  },
+  {
+   "src": "ig/jobs/g12-lisbon/end.mp4",
+   "dur": 1.8667
+  }
+ ],
+ "music": "ig/jobs/g12-lisbon/music.mp3",
+ "music_vol": [
+  [
+   0,
+   0.85
+  ]
+ ],
+ "blip_at": [],
+ "cover_at": 0.8
+}
