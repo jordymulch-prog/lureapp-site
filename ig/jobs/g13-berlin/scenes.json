@@ -1,0 +1,277 @@
+{
+ "dir": "ig/jobs/g13-berlin",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "card",
+   "dur": 2.0,
+   "title": "GTA 6 has\nside quests.\n\nSo does [Berlin]\ntonight:",
+   "size": 116
+  },
+  {
+   "id": "q1",
+   "type": "quest",
+   "dur": 2.0,
+   "n": "1",
+   "name": "Schleusenkrug",
+   "cat": "Dinner",
+   "catcolor": "#fff",
+   "where": "Tiergarten, Berlin",
+   "size": 84,
+   "color": "#FFD23D",
+   "spots": [
+    [
+     "Club der Visionaere",
+     "bar",
+     52.4967958,
+     13.4504805
+    ],
+    [
+     "Frannz Club",
+     "bar",
+     52.5382108,
+     13.4126884
+    ],
+    [
+     "SO36",
+     "club",
+     52.5003909,
+     13.4221612
+    ],
+    [
+     "Queso y Jamon Cocktails & Tapas",
+     "cocktails",
+     52.5385323,
+     13.4140365
+    ],
+    [
+     "Cafe Einstein",
+     "coffee",
+     52.517102,
+     13.3859461
+    ],
+    [
+     "Konditorei & Café Buchwald",
+     "coffee",
+     52.521226,
+     13.3476767
+    ],
+    [
+     "St. Oberholz",
+     "coffee",
+     52.5295304,
+     13.4017825
+    ],
+    [
+     "Schleusenkrug",
+     "dinner",
+     52.5112754,
+     13.335988
+    ],
+    [
+     "Ständige Vertretung",
+     "dinner",
+     52.5212101,
+     13.3853311
+    ],
+    [
+     "Columbiahalle",
+     "livemusic",
+     52.4847599,
+     13.3925085
+    ]
+   ],
+   "km": 3.4,
+   "mapbg": "#2B1426",
+   "grid": "#55294B"
+  },
+  {
+   "id": "q2",
+   "type": "quest",
+   "dur": 2.0,
+   "n": "2",
+   "name": "Queso y Jamon Cocktails & Tapas",
+   "cat": "Cocktails",
+   "catcolor": "#fff",
+   "where": "Prenzlauer Berg, Berlin",
+   "size": 62,
+   "color": "#5CF2A0",
+   "spots": [
+    [
+     "Club der Visionaere",
+     "bar",
+     52.4967958,
+     13.4504805
+    ],
+    [
+     "Frannz Club",
+     "bar",
+     52.5382108,
+     13.4126884
+    ],
+    [
+     "SO36",
+     "club",
+     52.5003909,
+     13.4221612
+    ],
+    [
+     "Queso y Jamon Cocktails & Tapas",
+     "cocktails",
+     52.5385323,
+     13.4140365
+    ],
+    [
+     "Cafe Einstein",
+     "coffee",
+     52.517102,
+     13.3859461
+    ],
+    [
+     "Konditorei & Café Buchwald",
+     "coffee",
+     52.521226,
+     13.3476767
+    ],
+    [
+     "St. Oberholz",
+     "coffee",
+     52.5295304,
+     13.4017825
+    ],
+    [
+     "Schleusenkrug",
+     "dinner",
+     52.5112754,
+     13.335988
+    ],
+    [
+     "Ständige Vertretung",
+     "dinner",
+     52.5212101,
+     13.3853311
+    ],
+    [
+     "Columbiahalle",
+     "livemusic",
+     52.4847599,
+     13.3925085
+    ]
+   ],
+   "km": 4.0,
+   "mapbg": "#10263A",
+   "grid": "#21486B"
+  },
+  {
+   "id": "q3",
+   "type": "quest",
+   "dur": 2.0,
+   "n": "3",
+   "name": "Frannz Club",
+   "cat": "Bar",
+   "catcolor": "#fff",
+   "where": "Prenzlauer Berg, Berlin",
+   "size": 88,
+   "color": "#FF7A5C",
+   "spots": [
+    [
+     "Club der Visionaere",
+     "bar",
+     52.4967958,
+     13.4504805
+    ],
+    [
+     "Frannz Club",
+     "bar",
+     52.5382108,
+     13.4126884
+    ],
+    [
+     "SO36",
+     "club",
+     52.5003909,
+     13.4221612
+    ],
+    [
+     "Queso y Jamon Cocktails & Tapas",
+     "cocktails",
+     52.5385323,
+     13.4140365
+    ],
+    [
+     "Cafe Einstein",
+     "coffee",
+     52.517102,
+     13.3859461
+    ],
+    [
+     "Konditorei & Café Buchwald",
+     "coffee",
+     52.521226,
+     13.3476767
+    ],
+    [
+     "St. Oberholz",
+     "coffee",
+     52.5295304,
+     13.4017825
+    ],
+    [
+     "Schleusenkrug",
+     "dinner",
+     52.5112754,
+     13.335988
+    ],
+    [
+     "Ständige Vertretung",
+     "dinner",
+     52.5212101,
+     13.3853311
+    ],
+    [
+     "Columbiahalle",
+     "livemusic",
+     52.4847599,
+     13.3925085
+    ]
+   ],
+   "km": 6.5,
+   "mapbg": "#1B1B22",
+   "grid": "#3A3A48"
+  },
+  {
+   "id": "zoom",
+   "type": "phonestill",
+   "dur": 2.5,
+   "shot": "appstore/m-1-map.png",
+   "title": "All on the [Lure map].",
+   "sub": "Plus which friends are out. Live.",
+   "note": "App screen shown: Amsterdam",
+   "size": 92,
+   "bg": "#FFD23D",
+   "fg": "#0C0B12",
+   "em": "#C92F14"
+  },
+  {
+   "id": "ask",
+   "type": "card",
+   "dur": 3.0,
+   "title": "1, 2 or 3?\nPick one.",
+   "sub": "Comment the number 👇",
+   "size": 128,
+   "bg": "#5CF2A0",
+   "color": "#0C0B12",
+   "subcolor": "#0C0B12"
+  },
+  {
+   "id": "end",
+   "type": "end",
+   "dur": 2.0,
+   "title": "Plan. Post. Meet.",
+   "sub": "Free on iPhone",
+   "bg": "#2B1426",
+   "fg": "#fff",
+   "subcolor": "#FFD23D"
+  }
+ ]
+}

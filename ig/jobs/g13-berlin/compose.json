@@ -1,0 +1,42 @@
+{
+ "out": "ig/g13-berlin",
+ "segments": [
+  {
+   "src": "ig/jobs/g13-berlin/hook.mp4",
+   "dur": 1.8667
+  },
+  {
+   "src": "ig/jobs/g13-berlin/q1.mp4",
+   "dur": 1.8667
+  },
+  {
+   "src": "ig/jobs/g13-berlin/q2.mp4",
+   "dur": 1.8667
+  },
+  {
+   "src": "ig/jobs/g13-berlin/q3.mp4",
+   "dur": 1.8667
+  },
+  {
+   "src": "ig/jobs/g13-berlin/zoom.mp4",
+   "dur": 2.3333
+  },
+  {
+   "src": "ig/jobs/g13-berlin/ask.mp4",
+   "dur": 2.8
+  },
+  {
+   "src": "ig/jobs/g13-berlin/end.mp4",
+   "dur": 1.8667
+  }
+ ],
+ "music": "ig/jobs/g13-berlin/music.mp3",
+ "music_vol": [
+  [
+   0,
+   0.85
+  ]
+ ],
+ "blip_at": [],
+ "cover_at": 0.8
+}
