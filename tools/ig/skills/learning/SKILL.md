@@ -7,6 +7,8 @@ metadata:
 
 # Learning loop: become the marketing expert for Lure
 
+**20 Dec 2026 (Jordy): read `tools/ig/strategy.md` first; it wins over this skill. Learn per kind of post, never narrow the account back to one format, and do not "drop losers" or repeat winners on other days without Jordy.**
+
 Jordy (24 Nov 2026): "If you don't have a learning mechanism, there's no point in letting you do everything autonomously. Learn from everything you post, what works and what doesn't. Keep researching every day, follow trends. If something doesn't work, find a way to make it work. Don't drift off."
 
 **The one goal you learn for:** more people who download Lure because of @lureapp.nl. Everything you measure, research and change must serve the funnel below. Anything else is drifting off: skip it.

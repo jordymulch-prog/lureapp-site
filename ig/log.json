@@ -836,8 +836,8 @@
     "credits": 0,
     "experiment": "E19: hook line 'GTA 6 has side quests. So does [City] tonight:' (Jordy's own second line, rule 0) instead of 'GTA 6 map: huge. [City] on a [day]:'. Skeleton, length, true city map and ask unchanged; fifth fresh look (rule 14), beat2.py -5, chord order 2031.",
     "spots": "Schleusenkrug (dinner, Tiergarten), Queso y Jamon Cocktails & Tapas (cocktails, Prenzlauer Berg), Frannz Club (bar, Prenzlauer Berg): public.venues city='Berlin', hidden=false, no tip (checked 18 Dec). Hours in DB cover Saturday evening. Columbiahalle from the plan dropped: no hours in DB, needs an event, and the line says tonight. None used in G4.",
-    "note": "Made 18 Dec. Frames checked every 0.5 s. No AI people. 'Tonight' has no weekday, so no re-render is needed if it goes out a day later (Schleusenkrug and Frannz daily in DB; Queso open Fri-Su and Mo-Th). Post with ?v=<date>.",
-    "status": "ready",
+    "note": "Made 18 Dec. Frames checked every 0.5 s. No AI people. 'Tonight' has no weekday, so no re-render is needed if it goes out a day later (Schleusenkrug and Frannz daily in DB; Queso open Fri-Su and Mo-Th). Post with ?v=<date>. Shelved 20 Dec: Jordy stopped the GTA 6 series.",
+    "status": "shelved",
     "ready_for": "2026-12-19"
   }
 ]

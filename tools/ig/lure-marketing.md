@@ -1,5 +1,7 @@
 # Lure: the marketing story (read before every post)
 
+**20 Dec 2026 (Jordy): `tools/ig/strategy.md` goes above everything in this file where they conflict. No AI people, no fixed formula.**
+
 ## PEOPLE + VARIETY (Jordy, 30 Nov 2026, after side-quests-2: "Gare video, onze content moet beter"). Overrides everything below where it conflicts.
 1. **More people.** Jordy: "juist meer mensen" + "meer AI-video". Reels show young people (AI video) in recognisable going-out situations: friends on the street, in a bar, getting ready, walking home. **Different young people every time, not the fixed crew** (Jordy's choice 30 Nov). MORE LIFE round 2 point 2 ("no AI faces") is lifted for these people; they are still never presented as customers, reviewers or real users.
 2. **Something different every post.** Jordy: "niet de hele tijd dezelfde soort video's, je moet iedere keer wat anders". No two posts in a row with the same format, setting or hook type. Rotate: AI people video, AI photo-dump, chat/POV meme, A/B pick with real spots, side quests, feature POV, results. The learning loop compares formats against each other instead of repeating one winner.
