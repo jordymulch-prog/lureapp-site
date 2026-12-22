@@ -839,5 +839,20 @@
     "note": "Made 18 Dec. Frames checked every 0.5 s. No AI people. 'Tonight' has no weekday, so no re-render is needed if it goes out a day later (Schleusenkrug and Frannz daily in DB; Queso open Fri-Su and Mo-Th). Post with ?v=<date>. Shelved 20 Dec: Jordy stopped the GTA 6 series.",
     "status": "shelved",
     "ready_for": "2026-12-19"
+  },
+  {
+    "date": "2026-12-22",
+    "kind": "Lure in use",
+    "idea": "You meet someone great at a party and lose their name by morning; next time let them scan your Lure code.",
+    "look": "Typed note on app-cream background (no music), then the real Friends screen slides up full-screen, orange ring on the Lure code, one dark pill line at the bottom. 10 s.",
+    "format": "reel",
+    "title": "you meet someone great at a party.",
+    "caption": "met someone great and never got their name? next time just let them scan your Lure code. it changes every 2 minutes, so nobody can add you from a photo.\n\nfree on iPhone, link in bio\n\n#studentlife #nightout #amsterdam",
+    "file": "ig/lure-code.mp4",
+    "credits": 0,
+    "music": "none (silent track)",
+    "script": "tools/ig/posts/lure-code.py",
+    "status": "ready",
+    "media_id": null
   }
 ]
