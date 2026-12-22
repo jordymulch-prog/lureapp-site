@@ -852,7 +852,8 @@
     "credits": 0,
     "music": "none (silent track)",
     "script": "tools/ig/posts/lure-code.py",
-    "status": "ready",
-    "media_id": null
+    "status": "posted",
+    "media_id": "18046165346661461",
+    "posted_at": "2026-12-22 ~18:05 UTC"
   }
 ]
